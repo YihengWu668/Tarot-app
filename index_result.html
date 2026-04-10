@@ -1,0 +1,1003 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Manifest Tarot · 显化塔罗</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Cinzel:wght@400;500&family=Ma+Shan+Zheng&display=swap" rel="stylesheet">
+<style>
+/* ══════════════════════════════════════════
+   MOONLIGHT PALETTE
+══════════════════════════════════════════ */
+:root {
+  --white:     #ffffff;
+  --pearl:     #f8f6f2;
+  --silver:    #e6e2db;
+  --mist:      #c4bbb0;
+  --smoke:     #968e84;
+  --ink:       #2a2420;
+  --gold:      #c8a86a;
+  --gold-pale: #e4d4a8;
+  --glow:      rgba(200,168,106,0.18);
+  --shimmer:   rgba(255,255,255,0.65);
+  --card-w:    88px;
+  --card-h:    154px;
+}
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  min-height:100vh;
+  background:var(--pearl);
+  color:var(--ink);
+  font-family:'Cormorant Garamond',serif;
+  font-weight: 666;
+  overflow-x:hidden;
+}
+
+/* canvas */
+#bg-canvas{position:fixed;inset:0;z-index:0;pointer-events:none}
+
+/* lang */
+.lang-toggle{position:fixed;top:1.4rem;right:1.8rem;z-index:200;display:flex;gap:.35rem}
+.lang-btn{
+  font-family:'Cinzel',serif;font-size:.6rem;letter-spacing:.12em;
+  padding:.28rem .65rem;background:rgba(255,255,255,.75);
+  border:1px solid var(--mist);color:var(--smoke);cursor:pointer;
+  transition:all .3s;backdrop-filter:blur(8px);
+}
+.lang-btn.active{background:var(--ink);color:var(--pearl);border-color:var(--ink)}
+
+/* screens */
+.screen{display:none;min-height:100vh;position:relative;z-index:1}
+.screen.active{display:flex}
+
+/* ════════════════ LANDING ════════════════ */
+#screen-landing{
+  flex-direction:column;align-items:center;justify-content:center;
+  text-align:center;padding:2rem 1.5rem;
+}
+
+.sigil-wrap{width:100px;height:100px;margin-bottom:2.6rem;position:relative}
+.sigil-outer{animation:spin 28s linear infinite}
+.sigil-inner{
+  animation:spin 16s linear infinite reverse;
+  position:absolute;top:50%;left:50%;transform:translate(-50%,-50%)
+}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+.title-cn{
+  font-family:'Ma Shan Zheng',cursive;
+  font-size:clamp(2rem,6vw,3.6rem);
+  color:var(--ink);letter-spacing:.28em;line-height:1
+}
+.title-en{
+  font-family:'Cinzel',serif;font-size:clamp(.68rem,1.8vw,.88rem);
+  color:var(--gold);letter-spacing:.42em;margin-top:.6rem;margin-bottom:2rem
+}
+.ornament{
+  display:flex;align-items:center;gap:.9rem;
+  margin:0 auto 2rem;width:fit-content
+}
+.ornament span{color:var(--gold);font-size:.65rem;opacity:.7}
+.ornament::before,.ornament::after{
+  content:'';width:50px;height:1px;
+  background:linear-gradient(90deg,transparent,var(--gold),transparent)
+}
+
+/* ── explanation box ── */
+.explain-box{
+  max-width:480px;margin:0 auto 2.6rem;
+  border:1px solid var(--silver);
+  background:rgba(255,255,255,.6);
+  padding:1.4rem 1.8rem;position:relative;
+  backdrop-filter:blur(4px);
+}
+.explain-box::before{
+  content:'✦';position:absolute;top:-.55rem;left:50%;
+  transform:translateX(-50%);background:var(--pearl);
+  padding:0 .5rem;color:var(--gold);font-size:.65rem
+}
+.explain-title{
+  font-family:'Cinzel',serif;font-size:.62rem;letter-spacing:.25em;
+  color:var(--gold);text-transform:uppercase;margin-bottom:.75rem
+}
+.explain-text{
+  font-size:clamp(.88rem,2.2vw,1rem);
+  color:var(--smoke);font-style:italic;line-height:1.9
+}
+
+.btn-start{
+  font-family:'Cinzel',serif;font-size:.7rem;letter-spacing:.26em;
+  color:var(--ink);background:transparent;
+  border:1px solid var(--ink);padding:.95rem 2.8rem;
+  cursor:pointer;position:relative;overflow:hidden;transition:all .45s
+}
+.btn-start::before{
+  content:'';position:absolute;inset:0;
+  background:var(--ink);transform:scaleX(0);transform-origin:left;
+  transition:transform .45s cubic-bezier(.4,0,.2,1);z-index:-1
+}
+.btn-start:hover{color:var(--pearl)}
+.btn-start:hover::before{transform:scaleX(1)}
+.btn-start::after{
+  content:'';position:absolute;top:0;left:-100%;width:60%;height:100%;
+  background:linear-gradient(90deg,transparent,rgba(255,255,255,.12),transparent);
+  animation:sweep 3.2s ease-in-out infinite
+}
+@keyframes sweep{0%,60%,100%{left:-100%}30%{left:140%}}
+
+/* ════════════════ DRAW ════════════════ */
+#screen-draw{
+  flex-direction:column;align-items:center;
+  justify-content:flex-start;
+  padding:5vh 1rem 2rem;text-align:center;gap:0
+}
+.draw-label{
+  font-family:'Cinzel',serif;font-size:.63rem;letter-spacing:.32em;
+  color:var(--gold);margin-bottom:.55rem;text-transform:uppercase
+}
+.draw-title{
+  font-family:'Ma Shan Zheng',cursive;
+  font-size:clamp(1.25rem,3.5vw,1.85rem);
+  color:var(--ink);letter-spacing:.18em;margin-bottom:.35rem
+}
+.draw-counter{
+  font-family:'Cinzel',serif;font-size:.58rem;letter-spacing:.18em;
+  color:var(--smoke);margin-bottom:2.2rem;min-height:1.2em;transition:all .4s
+}
+
+/* ── fan stage ── */
+.fan-stage{
+  position:relative;width:min(700px,96vw);height:330px;
+  margin:0 auto 1.2rem;flex-shrink:0
+}
+.fan-card{
+  position:absolute;width:var(--card-w);height:var(--card-h);
+  left:50%;top:50%;
+  transform-origin:50% 130%;
+  cursor:pointer;
+  transition:transform .6s cubic-bezier(.34,1.3,.64,1),
+             box-shadow .3s,filter .3s,opacity .4s;
+  border-radius:6px;
+  transform:translate(-50%,-50%);
+  opacity:0;
+}
+.fan-card .card-back{
+  position:absolute;inset:0;border-radius:6px;
+  background:var(--white);border:1px solid var(--silver);
+  box-shadow:0 2px 12px rgba(0,0,0,.07),inset 0 1px 0 var(--shimmer);
+  display:flex;align-items:center;justify-content:center;overflow:hidden;
+  transition:all .3s
+}
+.fan-card .card-back::before{
+  content:'';position:absolute;inset:0;border-radius:6px;
+  background:
+    radial-gradient(ellipse at 32% 28%,rgba(255,255,255,.55) 0%,transparent 55%),
+    radial-gradient(ellipse at 70% 72%,rgba(200,168,106,.07) 0%,transparent 50%)
+}
+.fan-card .card-back::after{
+  content:'';position:absolute;inset:5px;
+  border:1px solid rgba(200,168,106,.18);border-radius:3px;
+  background:repeating-linear-gradient(45deg,transparent,transparent 7px,
+    rgba(200,168,106,.025) 7px,rgba(200,168,106,.025) 8px)
+}
+.fan-sigil{position:relative;z-index:1;color:var(--gold);font-size:1.5rem;opacity:.3}
+
+.fan-card:hover .card-back{
+  box-shadow:0 8px 26px rgba(200,168,106,.22),0 2px 8px rgba(0,0,0,.09),
+             inset 0 1px 0 var(--shimmer);
+  border-color:var(--gold-pale)
+}
+.fan-card.selected .card-back{
+  background:var(--ink);border-color:var(--gold);
+  box-shadow:0 10px 36px rgba(0,0,0,.18),0 0 28px rgba(200,168,106,.28)
+}
+.fan-card.selected .fan-sigil{color:var(--gold-pale);opacity:.6}
+.fan-card.used{pointer-events:none;filter:grayscale(.45) opacity(.45)}
+
+/* ── tray ── */
+.selected-tray{
+  display:flex;gap:1.8rem;justify-content:center;align-items:flex-end;
+  min-height:180px;margin-bottom:2.2rem;flex-wrap:wrap;padding:0 .5rem
+}
+.tray-slot{
+  display:flex;flex-direction:column;align-items:center;gap:.55rem;
+  opacity:0;transform:translateY(14px);
+  transition:opacity .5s ease,transform .5s ease
+}
+.tray-slot.visible{opacity:1;transform:translateY(0)}
+
+.tray-card{width:90px;height:158px;perspective:900px}
+.tray-card-inner{
+  width:100%;height:100%;position:relative;transform-style:preserve-3d;
+  transition:transform .85s cubic-bezier(.4,0,.2,1)
+}
+.tray-card.flipped .tray-card-inner{transform:rotateY(180deg)}
+
+.tray-card-back,.tray-card-front{
+  position:absolute;inset:0;backface-visibility:hidden;border-radius:6px
+}
+.tray-card-back{
+  background:var(--ink);border:1px solid var(--gold);
+  display:flex;align-items:center;justify-content:center;
+  box-shadow:0 6px 22px rgba(0,0,0,.14)
+}
+.tray-card-back::before{content:'';position:absolute;inset:5px;border:1px solid rgba(200,168,106,.28);border-radius:3px}
+.tray-card-back::after{content:'✦';color:var(--gold);font-size:1.8rem;opacity:.45}
+
+.tray-card-front{
+  background:var(--white);border:1px solid var(--silver);
+  transform:rotateY(180deg);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  gap:.3rem;padding:.65rem .45rem;overflow:hidden;
+  box-shadow:0 6px 22px rgba(0,0,0,.09),inset 0 1px 0 var(--shimmer)
+}
+.tray-card-front::before{
+  content:'';position:absolute;inset:0;
+  background:radial-gradient(ellipse at 38% 22%,rgba(255,255,255,.75) 0%,transparent 58%);
+  pointer-events:none
+}
+.tray-card-front .card-img{
+  position:absolute;inset:0;width:100%;height:100%;
+  object-fit:cover;border-radius:6px
+}
+.tray-card-front .card-overlay{
+  position:absolute;bottom:0;left:0;right:0;
+  background:linear-gradient(transparent,rgba(42,36,32,.84));
+  padding:.75rem .4rem .42rem;
+  display:flex;flex-direction:column;align-items:center;gap:.15rem;
+  border-radius:0 0 6px 6px;z-index:2
+}
+.card-emoji{font-size:2rem;filter:drop-shadow(0 2px 6px rgba(200,168,106,.3));position:relative}
+.card-name-en{font-family:'Cinzel',serif;font-size:.41rem;letter-spacing:.1em;color:var(--gold);text-align:center;line-height:1.4;position:relative}
+.card-name-cn{font-family:'Ma Shan Zheng',cursive;font-size:.76rem;color:var(--ink);text-align:center;position:relative}
+.has-image .card-name-cn{color:#f2ede6}
+.tray-card.flipped .tray-card-front{animation:flip-glow 1.8s ease-out .82s 1}
+@keyframes flip-glow{
+  0%{box-shadow:0 6px 22px rgba(0,0,0,.09),0 0 46px rgba(200,168,106,.5)}
+  100%{box-shadow:0 6px 22px rgba(0,0,0,.09),0 0 0 rgba(200,168,106,0)}
+}
+
+.tray-pos{font-family:'Cinzel',serif;font-size:.56rem;letter-spacing:.14em;color:var(--smoke);text-align:center}
+
+.btn-proceed{
+  font-family:'Cinzel',serif;font-size:.68rem;letter-spacing:.2em;
+  color:var(--pearl);background:var(--ink);border:none;
+  padding:.88rem 2.6rem;cursor:pointer;
+  opacity:0;pointer-events:none;transform:translateY(10px);
+  transition:opacity .5s,transform .5s,background .3s;
+  position:relative;overflow:hidden
+}
+.btn-proceed::after{content:'';position:absolute;inset:1px;border:1px solid var(--gold);opacity:.35}
+.btn-proceed.visible{opacity:1;pointer-events:all;transform:translateY(0)}
+.btn-proceed:hover{background:#3a2f2a}
+
+/* ════════════════ READING ════════════════ */
+#screen-reading{
+  flex-direction:column;align-items:center;
+  padding:4rem 1.5rem 5rem;
+  max-width:800px;margin:0 auto;gap:0
+}
+.reading-header{text-align:center;margin-bottom:2.4rem;width:100%}
+.sub-label{
+  font-family:'Cinzel',serif;font-size:.62rem;letter-spacing:.3em;
+  color:var(--gold);text-transform:uppercase;margin-bottom:.5rem
+}
+.sub-title{
+  font-family:'Ma Shan Zheng',cursive;
+  font-size:clamp(1.1rem,3vw,1.5rem);
+  letter-spacing:.14em;color:var(--ink)
+}
+
+/* mini spread */
+.mini-spread{
+  display:flex;gap:1.4rem;justify-content:center;
+  flex-wrap:wrap;margin-bottom:2.8rem;width:100%
+}
+.mini-card{display:flex;flex-direction:column;align-items:center;gap:.5rem}
+.mini-face{
+  width:68px;height:119px;border-radius:5px;
+  background:var(--white);border:1px solid var(--silver);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  gap:.3rem;padding:.45rem;overflow:hidden;position:relative;
+  box-shadow:0 3px 14px rgba(0,0,0,.07),inset 0 1px 0 var(--shimmer)
+}
+.mini-face::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 38% 22%,rgba(255,255,255,.65) 0%,transparent 60%);pointer-events:none}
+.mini-face img{width:100%;height:100%;object-fit:cover;border-radius:4px;position:absolute;inset:0}
+.m-emoji{font-size:1.5rem;position:relative;z-index:1}
+.m-cn{font-family:'Ma Shan Zheng',cursive;font-size:.68rem;color:var(--ink);position:relative;z-index:1}
+.mini-pos{font-family:'Cinzel',serif;font-size:.5rem;letter-spacing:.1em;color:var(--smoke)}
+
+/* card section */
+.card-section{
+  width:100%;margin-bottom:2.2rem;
+  opacity:0;transform:translateY(16px);
+  transition:opacity .6s ease,transform .6s ease
+}
+.card-section.in{opacity:1;transform:translateY(0)}
+
+.sec-header{
+  display:flex;align-items:center;gap:1rem;
+  margin-bottom:1.1rem;padding-bottom:.75rem;
+  border-bottom:1px solid var(--silver)
+}
+.sec-num{
+  font-family:'Cinzel',serif;font-size:.56rem;letter-spacing:.14em;
+  color:var(--white);background:var(--ink);
+  padding:.28rem .58rem;flex-shrink:0
+}
+.sec-pos{
+  font-family:'Cinzel',serif;font-size:.56rem;letter-spacing:.18em;
+  color:var(--gold);text-transform:uppercase
+}
+.sec-card-name{
+  font-family:'Ma Shan Zheng',cursive;font-size:1.05rem;color:var(--ink)
+}
+
+.sec-body{
+  background:var(--white);border:1px solid var(--silver);
+  padding:1.7rem 1.9rem;position:relative;
+  box-shadow:0 2px 10px rgba(0,0,0,.045),inset 0 1px 0 var(--shimmer)
+}
+.sec-body::before{
+  content:'✦';position:absolute;top:-.5rem;left:1.8rem;
+  background:var(--pearl);padding:0 .38rem;
+  color:var(--gold);font-size:.62rem
+}
+.sec-text{font-size:1rem;line-height:2;color:var(--ink);font-style:italic}
+
+/* ── SUMMARY ── */
+.summary-section{
+  width:100%;margin-bottom:2.5rem;
+  opacity:0;transform:translateY(16px);
+  transition:opacity .65s ease,transform .65s ease
+}
+.summary-section.in{opacity:1;transform:translateY(0)}
+
+.summary-box{
+  background:var(--white);border:1px solid var(--silver);
+  padding:2rem 2.2rem;position:relative;
+  box-shadow:0 2px 12px rgba(0,0,0,.05),inset 0 1px 0 var(--shimmer)
+}
+.summary-box::before{
+  content:'✦ ✦ ✦';position:absolute;top:-.6rem;left:50%;
+  transform:translateX(-50%);background:var(--pearl);
+  padding:0 .7rem;color:var(--gold);font-size:.62rem;letter-spacing:.28em
+}
+.summary-type-badge{
+  display:inline-block;
+  font-family:'Cinzel',serif;font-size:.55rem;letter-spacing:.2em;
+  color:var(--white);padding:.25rem .8rem;margin-bottom:1.1rem;
+  text-transform:uppercase
+}
+.badge-positive{background:#7a9e7e}
+.badge-negative{background:#9e7a7a}
+.badge-chaotic {background:#9a8a6a}
+
+.summary-text{font-size:1rem;line-height:2.05;color:var(--ink);font-style:italic}
+
+/* jewelry */
+.jewelry-section{width:100%;margin-bottom:2.4rem;text-align:center}
+.jewelry-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:1.2rem;margin-top:1.4rem}
+.jewelry-card{
+  border:1px solid var(--silver);background:var(--white);padding:1.2rem;
+  display:flex;flex-direction:column;align-items:center;gap:.65rem;
+  transition:transform .3s,box-shadow .3s;
+  box-shadow:0 2px 10px rgba(0,0,0,.045),inset 0 1px 0 var(--shimmer)
+}
+.jewelry-card:hover{transform:translateY(-3px);box-shadow:0 8px 22px rgba(200,168,106,.18)}
+.jewelry-img{
+  width:100%;aspect-ratio:1;overflow:hidden;
+  background:linear-gradient(135deg,#f3ede2,#ebe4d8);
+  display:flex;align-items:center;justify-content:center;font-size:2.4rem
+}
+.jewelry-img img{width:100%;height:100%;object-fit:cover}
+.jewelry-name{font-family:'Cinzel',serif;font-size:.6rem;letter-spacing:.14em;color:var(--ink)}
+.jewelry-desc{font-size:.78rem;color:var(--smoke);font-style:italic;text-align:center;line-height:1.6}
+
+/* CTA */
+.cta-block{
+  width:100%;text-align:center;padding:2.4rem 2rem;
+  border:1px solid var(--silver);background:var(--white);
+  position:relative;overflow:hidden;
+  box-shadow:0 2px 14px rgba(0,0,0,.05),inset 0 1px 0 var(--shimmer)
+}
+.cta-block::before{
+  content:'';position:absolute;top:0;left:0;right:0;height:1px;
+  background:linear-gradient(90deg,transparent,var(--gold),transparent)
+}
+.cta-title{font-family:'Ma Shan Zheng',cursive;font-size:clamp(1.15rem,3vw,1.6rem);letter-spacing:.14em;color:var(--ink);margin-bottom:.5rem}
+.cta-sub{font-size:.88rem;color:var(--smoke);font-style:italic;margin-bottom:1.8rem;line-height:1.75;max-width:480px;margin-left:auto;margin-right:auto}
+.cta-buttons{display:flex;gap:.9rem;justify-content:center;flex-wrap:wrap}
+.btn-cta{
+  font-family:'Cinzel',serif;font-size:.62rem;letter-spacing:.18em;
+  padding:.9rem 2rem;cursor:pointer;transition:all .35s;
+  text-decoration:none;display:inline-block
+}
+.btn-a{background:var(--ink);color:var(--pearl);border:1px solid var(--ink)}
+.btn-a:hover{background:#3a2f2a}
+.btn-b{background:transparent;color:var(--ink);border:1px solid var(--gold)}
+.btn-b:hover{background:var(--gold);color:var(--white)}
+
+.btn-again{
+  margin-top:2.4rem;font-family:'Cinzel',serif;font-size:.6rem;letter-spacing:.18em;
+  color:var(--smoke);background:none;border:none;cursor:pointer;
+  text-decoration:underline;text-underline-offset:4px
+}
+.btn-again:hover{color:var(--gold)}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:translateY(0)}
+
+/* particles */
+.particle{position:fixed;pointer-events:none;z-index:999;border-radius:50%;animation:pfly 1.2s ease-out forwards}
+@keyframes pfly{from{opacity:1;transform:translate(0,0) scale(1)}to{opacity:0;transform:var(--tx) scale(0)}}
+
+/* mobile */
+@media(max-width:520px){
+  .fan-stage{height:270px}
+  :root{--card-w:70px;--card-h:122px}
+  .selected-tray{gap:1rem}
+  .tray-card{width:76px;height:133px}
+  .sec-body{padding:1.2rem 1rem}
+  .summary-box{padding:1.5rem 1.1rem}
+  .cta-block{padding:1.8rem 1rem}
+}
+</style>
+</head>
+<body>
+<canvas id="bg-canvas"></canvas>
+
+<div class="lang-toggle">
+  <button class="lang-btn" onclick="setLang('zh')" id="btn-zh">中文</button>
+  <button class="lang-btn active" onclick="setLang('en')" id="btn-en">EN</button>
+</div>
+
+<!-- ══════════════ LANDING ══════════════ -->
+<div class="screen active" id="screen-landing">
+  <div class="sigil-wrap">
+    <svg class="sigil-outer" width="100" height="100" viewBox="0 0 100 100" fill="none">
+      <circle cx="50" cy="50" r="46" stroke="#c8a86a" stroke-width=".55" stroke-dasharray="4.5 3.5"/>
+      <polygon points="50,6 62,40 96,40 70,62 80,96 50,74 20,96 30,62 4,40 38,40"
+        stroke="#c8a86a" stroke-width=".5" fill="none" opacity=".55"/>
+    </svg>
+    <svg class="sigil-inner" width="46" height="46" viewBox="0 0 46 46" fill="none">
+      <circle cx="23" cy="23" r="19" stroke="#c8a86a" stroke-width=".55"/>
+      <circle cx="23" cy="23" r="11" stroke="#c8a86a" stroke-width=".5" stroke-dasharray="2.5 2"/>
+      <circle cx="23" cy="23" r="3.5" fill="#c8a86a" opacity=".45"/>
+    </svg>
+  </div>
+
+  <div class="title-cn" data-zh="显化塔罗" data-en="Manifest Tarot">Manifest Tarot</div>
+  <div class="title-en">显化塔罗</div>
+  <div class="ornament"><span>✦</span></div>
+
+  <!-- Explanation -->
+  <div class="explain-box">
+    <div class="explain-title" data-zh="什么是显化塔罗？" data-en="What is Manifest Tarot?">What is Manifest Tarot?</div>
+    <div class="explain-text"
+      data-zh="显化，是将你内心最深的渴望引入现实的古老艺术。<br>塔罗，则是一面镜子——它照见你此刻的能量，告诉你是否行走在正确的显化道路上，帮助你更快地校准自己，抵达你所渴望的一切。"
+      data-en="Manifestation is the timeless art of drawing your deepest desires into reality.<br>Tarot is the mirror — it reads the energy you carry right now, revealing whether you walk the right path of manifestation, and guiding you to realign yourself and arrive at everything you desire, sooner.">
+      Manifestation is the timeless art of drawing your deepest desires into reality.<br>Tarot is the mirror — it reads the energy you carry right now, revealing whether you walk the right path of manifestation, and guiding you to realign yourself and arrive at everything you desire, sooner.
+    </div>
+  </div>
+
+  <button class="btn-start" onclick="goToDraw()">
+    <span data-zh="展开牌阵" data-en="OPEN THE SPREAD">OPEN THE SPREAD</span>
+  </button>
+</div>
+
+<!-- ══════════════ DRAW ══════════════ -->
+<div class="screen" id="screen-draw">
+  <div class="draw-label" data-zh="塔罗抽取" data-en="DRAW YOUR CARDS">DRAW YOUR CARDS</div>
+  <div class="draw-title" data-zh="从牌阵中选择三张" data-en="Choose three cards from the spread">Choose three cards from the spread</div>
+  <div class="draw-counter" id="draw-counter"></div>
+
+  <div class="fan-stage" id="fan-stage"></div>
+
+  <div class="selected-tray" id="selected-tray">
+    <div class="tray-slot" id="slot-0">
+      <div class="tray-card" id="tray-0">
+        <div class="tray-card-inner">
+          <div class="tray-card-back"></div>
+          <div class="tray-card-front"></div>
+        </div>
+      </div>
+      <div class="tray-pos" data-zh="过去 · 根源" data-en="Past · Root">Past · Root</div>
+    </div>
+    <div class="tray-slot" id="slot-1">
+      <div class="tray-card" id="tray-1">
+        <div class="tray-card-inner">
+          <div class="tray-card-back"></div>
+          <div class="tray-card-front"></div>
+        </div>
+      </div>
+      <div class="tray-pos" data-zh="现在 · 当下" data-en="Present · Now">Present · Now</div>
+    </div>
+    <div class="tray-slot" id="slot-2">
+      <div class="tray-card" id="tray-2">
+        <div class="tray-card-inner">
+          <div class="tray-card-back"></div>
+          <div class="tray-card-front"></div>
+        </div>
+      </div>
+      <div class="tray-pos" data-zh="未来 · 潜力" data-en="Future · Potential">Future · Potential</div>
+    </div>
+  </div>
+
+  <button class="btn-proceed" id="btn-proceed" onclick="goToReading()">
+    <span data-zh="开始解读" data-en="BEGIN READING">BEGIN READING</span>
+  </button>
+</div>
+<!-- ══════════════ TICTOC ══════════════ -->
+<div id="contact-modal" onclick="this.style.display='none'" style="
+  display:none; position:fixed; inset:0; z-index:1000;
+  background:rgba(0,0,0,0.6); align-items:center; justify-content:center;
+">
+  <img src="images/tictoc-qr.jpg" style="
+    max-width:320px; max-height:80vh;
+    border-radius:8px; box-shadow:0 8px 32px rgba(0,0,0,0.4);
+  ">
+</div>
+
+<!-- ══════════════ READING ══════════════ -->
+<div class="screen" id="screen-reading">
+
+  <div class="reading-header reveal">
+    <div class="sub-label" data-zh="显化解读" data-en="MANIFESTATION READING">MANIFESTATION READING</div>
+    <div class="sub-title" data-zh="宇宙给你的信息" data-en="Messages from the Universe">Messages from the Universe</div>
+  </div>
+
+  <div class="mini-spread reveal" id="mini-spread"></div>
+
+  <!-- 3 card sections injected by JS -->
+  <div id="sections-container"></div>
+
+  <!-- Summary -->
+  <div class="summary-section" id="summary-section">
+    <div class="sub-label" style="text-align:center;margin-bottom:.8rem"
+      data-zh="整体显化能量" data-en="OVERALL ENERGY READING">OVERALL ENERGY READING</div>
+    <div class="summary-box">
+      <div id="summary-badge"></div>
+      <div class="summary-text" id="summary-text"></div>
+    </div>
+  </div>
+
+  <!-- Jewelry -->
+  <div class="jewelry-section reveal" id="jewelry-section" style="display:none">
+    <div class="sub-label" data-zh="增强你的显化能量" data-en="AMPLIFY YOUR ENERGY">AMPLIFY YOUR ENERGY</div>
+    <div class="sub-title" data-zh="推荐为你佩戴的首饰" data-en="Recommended Jewelry">Recommended Jewelry</div>
+    <div class="jewelry-grid" id="jewelry-grid"></div>
+  </div>
+
+  <!-- CTA -->
+  <div class="cta-block reveal" id="cta-block" style="display:none">
+    <div class="cta-title" data-zh="深入探索你的显化之路" data-en="Deepen Your Manifestation Journey">Deepen Your Manifestation Journey</div>
+    <div class="cta-sub"
+      data-zh="感受到牌面的召唤了吗？我提供更深层的高维解读，以及一对一的私人显化服务。"
+      data-en="Feeling the call of the cards? I offer deeper high-dimensional readings and private one-on-one manifestation sessions.">
+      Feeling the call of the cards? I offer deeper high-dimensional readings and private one-on-one manifestation sessions.
+    </div>
+    <div class="cta-buttons">
+      <!-- ✏️ Replace href="#" with your contact link -->
+      <a href="#" class="btn-cta btn-b" onclick="event.preventDefault(); showContact()"><span data-zh="✦ 高维解读" data-en="✦ Deep Reading">✦ Deep Reading</span></a>
+      <a href="#" class="btn-cta btn-b"><span data-zh="私人显化服务" data-en="Private Session">Private Session</span></a>
+    </div>
+  </div>
+
+  <button class="btn-again" onclick="restart()">
+    <span data-zh="重新抽牌" data-en="Draw Again">Draw Again</span>
+  </button>
+</div>
+
+<!-- ══════════════════════════════════════
+     SCRIPTS
+══════════════════════════════════════ -->
+<script>
+// ════════════════════════════════════════
+//  CARD DATA
+//  ✏️  img: fill in image path, e.g. 'images/00-fool.jpg'
+//     Leave '' to use emoji style
+//  Recommended image ratio: ~1:1.73 (300×520px)
+// ════════════════════════════════════════
+const CARDS = [
+  {id:0,  emoji:'🌟',en:'The Fool',          cn:'愚者',     energy:'new-beginnings',img:'images/Thefool.png'},
+  {id:1,  emoji:'🪄',en:'The Magician',       cn:'魔术师',   energy:'willpower',     img:'images/TheMagician.png'},
+  {id:2,  emoji:'🌙',en:'The High Priestess', cn:'女祭司',   energy:'intuition',     img:'images/TheHighPrietess.png'},
+  {id:3,  emoji:'🌸',en:'The Empress',        cn:'皇后',     energy:'abundance',     img:'images/TheEmpress.png'},
+  {id:4,  emoji:'👑',en:'The Emperor',        cn:'皇帝',     energy:'authority',     img:'images/TheEmperor.png'},
+  {id:5,  emoji:'🕊️',en:'The Hierophant',    cn:'教皇',     energy:'tradition',     img:'images/TheHierophant.png'},
+  {id:6,  emoji:'💫',en:'The Lovers',         cn:'恋人',     energy:'union',         img:'images/TheLovers.png'},
+  {id:7,  emoji:'🏆',en:'The Chariot',        cn:'战车',     energy:'victory',       img:'images/TheChariot.png'},
+  {id:8,  emoji:'🦁',en:'Strength',           cn:'力量',     energy:'courage',       img:'images/Strength.png'},
+  {id:9,  emoji:'🔦',en:'The Hermit',         cn:'隐者',     energy:'wisdom',        img:'images/TheHermit.png'},
+  {id:10, emoji:'🎡',en:'Wheel of Fortune',   cn:'命运之轮', energy:'cycles',        img:'images/TheWheelofFortune.png'},
+  {id:11, emoji:'⚖️',en:'Justice',            cn:'正义',     energy:'balance',       img:'images/Justice.png'},
+  {id:12, emoji:'🌊',en:'The Hanged Man',     cn:'倒吊人',   energy:'surrender',     img:'images/TheHangedOne.png'},
+  {id:13, emoji:'🦋',en:'Death',              cn:'死神',     energy:'transformation',img:'images/Death.png'},
+  {id:16, emoji:'⚡',en:'The Tower',          cn:'高塔',     energy:'breakthrough',  img:'images/TheTower.png'},
+  {id:17, emoji:'✨',en:'The Star',           cn:'星星',     energy:'hope',          img:'images/TheStar.png'},
+  {id:18, emoji:'🌕',en:'The Moon',           cn:'月亮',     energy:'mystery',       img:'images/TheMoon.png'},
+  {id:19, emoji:'☀️',en:'The Sun',            cn:'太阳',     energy:'joy',           img:'images/TheSun.png'},
+  {id:20, emoji:'📯',en:'Judgement',          cn:'审判',     energy:'awakening',     img:'images/Judgement.png'},
+  {id:21, emoji:'🌍',en:'The World',          cn:'世界',     energy:'completion',    img:'images/TheWorld.png'},
+];
+
+const POS_KEYS = ['past','present','future'];
+const POS_ZH   = ['过去 · 根源','现在 · 当下','未来 · 潜力'];
+const POS_EN   = ['Past · Root','Present · Now','Future · Potential'];
+const POS_ROM  = ['I','II','III'];
+
+// ── State
+let lang = 'en';
+let drawnCards = [];
+let selectedCount = 0;
+let fanCards = [], fanEls = [];
+let readingsData = null, summariesData = null;
+
+// ── Load JSON
+async function loadData() {
+  try {
+    const [rRes, sRes] = await Promise.all([
+      fetch('readings.json'), fetch('summaries.json')
+    ]);
+    readingsData  = await rRes.json();
+    summariesData = await sRes.json();
+  } catch(e) { console.warn('JSON load error', e); }
+}
+loadData();
+
+// ════════════════════════════════════════
+//  MOONLIGHT CANVAS
+// ════════════════════════════════════════
+(function(){
+  const cv = document.getElementById('bg-canvas');
+  const cx = cv.getContext('2d');
+  let W,H,pts=[];
+  function resize(){W=cv.width=innerWidth;H=cv.height=innerHeight}
+  resize(); window.addEventListener('resize',resize);
+  for(let i=0;i<55;i++) pts.push({
+    type:'star',x:Math.random(),y:Math.random(),
+    r:Math.random()*1.3+.3,
+    ph:Math.random()*Math.PI*2,
+    sp:Math.random()*.007+.002,
+    dr:(Math.random()-.5)*.00012
+  });
+  for(let i=0;i<5;i++) pts.push({
+    type:'glow',x:Math.random(),y:Math.random(),
+    rx:.14+Math.random()*.18,ry:.09+Math.random()*.13,
+    ph:Math.random()*Math.PI*2,sp:.003+Math.random()*.003,
+    dx:(Math.random()-.5)*.0003,dy:(Math.random()-.5)*.0002
+  });
+  (function tick(){
+    cx.clearRect(0,0,W,H);
+    pts.forEach(p=>{
+      if(p.type==='glow'){
+        p.ph+=p.sp;p.x+=p.dx;p.y+=p.dy;
+        if(p.x<-.1)p.x=1.1;if(p.x>1.1)p.x=-.1;
+        if(p.y<-.1)p.y=1.1;if(p.y>1.1)p.y=-.1;
+        const a=(Math.sin(p.ph)*.5+.5)*.038;
+        const g=cx.createRadialGradient(p.x*W,p.y*H,0,p.x*W,p.y*H,p.rx*W);
+        g.addColorStop(0,`rgba(200,168,106,${a})`);g.addColorStop(1,'transparent');
+        cx.beginPath();cx.ellipse(p.x*W,p.y*H,p.rx*W,p.ry*H,0,0,Math.PI*2);
+        cx.fillStyle=g;cx.fill();
+      } else {
+        p.ph+=p.sp;p.x+=p.dr;
+        if(p.x<0)p.x=1;if(p.x>1)p.x=0;
+        const a=(Math.sin(p.ph)*.5+.5)*.42;
+        cx.beginPath();cx.arc(p.x*W,p.y*H,p.r,0,Math.PI*2);
+        cx.fillStyle=`rgba(200,168,106,${a})`;cx.fill();
+      }
+    });
+    requestAnimationFrame(tick);
+  })();
+})();
+
+// ════════════════════════════════════════
+//  LANGUAGE
+// ════════════════════════════════════════
+function setLang(l){
+  lang=l;
+  document.getElementById('btn-zh').classList.toggle('active',l==='zh');
+  document.getElementById('btn-en').classList.toggle('active',l==='en');
+  document.querySelectorAll('[data-zh]').forEach(el=>{
+    el.innerHTML=el.getAttribute('data-'+l);
+  });
+  updateCounter();
+}
+
+// ════════════════════════════════════════
+//  NAVIGATION
+// ════════════════════════════════════════
+function showScreen(id){
+  document.querySelectorAll('.screen').forEach(s=>s.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+  window.scrollTo(0,0);
+}
+function restart(){
+  drawnCards=[];selectedCount=0;fanCards=[];fanEls=[];
+  showScreen('screen-landing');
+}
+
+function goToDraw(){
+  drawnCards=[];selectedCount=0;
+  initFan();
+  resetTray();
+  updateCounter();
+  document.getElementById('btn-proceed').classList.remove('visible');
+  showScreen('screen-draw');
+  setTimeout(openFan,80);
+}
+
+function goToReading(){
+  showScreen('screen-reading');
+  buildMiniSpread();
+  buildSections();
+  buildSummary();
+  showJewelry();
+  const cta=document.getElementById('cta-block');
+  cta.style.display='';
+  document.querySelectorAll('#screen-reading .reveal').forEach((el,i)=>{
+    setTimeout(()=>el.classList.add('in'),i*110);
+  });
+  document.querySelectorAll('#screen-reading .card-section').forEach((el,i)=>{
+    setTimeout(()=>el.classList.add('in'),200+i*170);
+  });
+  setTimeout(()=>{
+    document.getElementById('summary-section').classList.add('in');
+  },700);
+  setTimeout(()=>cta.classList.add('in'),900);
+}
+
+// ════════════════════════════════════════
+//  FAN SPREAD
+// ════════════════════════════════════════
+function shuffle(a){
+  const b=[...a];
+  for(let i=b.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[b[i],b[j]]=[b[j],b[i]]}
+  return b;
+}
+function rand(arr){return arr[Math.floor(Math.random()*arr.length)]}
+
+function initFan(){
+  fanCards=shuffle(CARDS).slice(0,22);
+  const stage=document.getElementById('fan-stage');
+  stage.innerHTML='';fanEls=[];
+  fanCards.forEach((card,i)=>{
+    const el=document.createElement('div');
+    el.className='fan-card';
+    el.innerHTML=`<div class="card-back"><span class="fan-sigil">✦</span></div>`;
+    el.style.zIndex=i;
+    el.addEventListener('click',()=>onFanClick(i));
+    stage.appendChild(el);fanEls.push(el);
+  });
+}
+function openFan(){
+  const n=fanCards.length;
+  const arc=Math.min(168,n*7.8);
+  const start=-arc/2;const step=arc/(n-1);
+  const R=270;
+  fanEls.forEach((el,i)=>{
+    const deg=start+step*i;
+    const rad=deg*Math.PI/180;
+    const tx=Math.sin(rad)*R*.37;
+    const ty=-Math.cos(rad)*R*.27+R*.1;
+    el.style.transitionDelay=`${i*20}ms`;
+    el.style.opacity='1';
+    el.style.transform=`translate(calc(-50% + ${tx}px),calc(-50% + ${ty}px)) rotate(${deg*.88}deg)`;
+  });
+}
+function onFanClick(i){
+  const el=fanEls[i];
+  if(el.classList.contains('selected')||el.classList.contains('used'))return;
+  if(selectedCount>=3)return;
+  el.classList.add('selected','used');
+  el.style.zIndex=50+selectedCount;
+  // lift
+  const cur=el.style.transform;
+  el.style.transform=cur+' translateY(-20px) scale(1.07)';
+  const rect=el.getBoundingClientRect();
+  burst(rect.left+rect.width/2,rect.top+rect.height/2,12);
+  // flash deck
+  el.style.filter='drop-shadow(0 0 18px rgba(200,168,106,.75))';
+  setTimeout(()=>el.style.filter='',350);
+  const card=fanCards[i];
+  drawnCards.push(card);
+  placeTray(selectedCount,card);
+  selectedCount++;
+  updateCounter();
+  if(selectedCount===3)
+    setTimeout(()=>document.getElementById('btn-proceed').classList.add('visible'),950);
+}
+
+// ── counters
+const CTR_ZH=['尚未选择 · 请点击任意一张牌','已选 1 / 3 · 继续选择','已选 2 / 3 · 再选一张','三张已选定 · 可以开始解读'];
+const CTR_EN=['None selected · click any card','1 / 3 selected · keep going','2 / 3 selected · one more','All 3 selected · ready to read'];
+function updateCounter(){
+  const el=document.getElementById('draw-counter');
+  if(!el)return;
+  el.textContent=(lang==='zh'?CTR_ZH:CTR_EN)[selectedCount]||'';
+}
+
+// ── tray
+function resetTray(){
+  for(let i=0;i<3;i++){
+    document.getElementById(`slot-${i}`).classList.remove('visible');
+    const tc=document.getElementById(`tray-${i}`);
+    tc.classList.remove('flipped');
+    tc.querySelector('.tray-card-front').innerHTML='';
+    tc.querySelector('.tray-card-front').classList.remove('has-image');
+  }
+}
+function placeTray(idx,card){
+  const slot=document.getElementById(`slot-${idx}`);
+  const tc=document.getElementById(`tray-${idx}`);
+  const front=tc.querySelector('.tray-card-front');
+  const hasImg=card.img&&card.img.trim()!=='';
+  if(hasImg){
+    front.classList.add('has-image');
+    front.innerHTML=`<img class="card-img" src="${card.img}" alt="${card.cn}">
+      <div class="card-overlay"><div class="card-name-cn">${card.cn}</div></div>`;
+  } else {
+    front.innerHTML=`<div class="card-emoji">${card.emoji}</div>
+      <div class="card-name-en">${card.en.toUpperCase()}</div>
+      <div class="card-name-cn">${card.cn}</div>`;
+  }
+  setTimeout(()=>slot.classList.add('visible'),50);
+  setTimeout(()=>tc.classList.add('flipped'),320+idx*130);
+}
+
+// ════════════════════════════════════════
+//  READING SCREEN
+// ════════════════════════════════════════
+function buildMiniSpread(){
+  document.getElementById('mini-spread').innerHTML=
+    drawnCards.map((c,i)=>{
+      const hasImg=c.img&&c.img.trim()!=='';
+      const face=hasImg
+        ?`<img src="${c.img}" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:4px">`
+        :`<div class="m-emoji">${c.emoji}</div><div class="m-cn">${c.cn}</div>`;
+      return `<div class="mini-card">
+        <div class="mini-face">${face}</div>
+        <div class="mini-pos">${lang==='zh'?POS_ZH[i]:POS_EN[i]}</div>
+      </div>`;
+    }).join('');
+}
+
+function pickVariant(arr){
+  if(!arr||!arr.length)return null;
+  return arr[Math.floor(Math.random()*arr.length)];
+}
+
+function buildSections(){
+  const container=document.getElementById('sections-container');
+  container.innerHTML='';
+  drawnCards.forEach((card,i)=>{
+    let text='';
+    if(readingsData){
+      const entry=readingsData.cards[String(card.id)];
+      if(entry){
+        const variants=entry[POS_KEYS[i]];
+        const v=pickVariant(variants);
+        if(v) text=lang==='zh'?v.zh:v.en;
+      }
+    }
+    const posLabel=lang==='zh'?POS_ZH[i]:POS_EN[i];
+    const cardName=lang==='zh'?card.cn:card.en;
+
+    const sec=document.createElement('div');
+    sec.className='card-section';
+    sec.innerHTML=`
+      <div class="sec-header">
+        <span class="sec-num">${POS_ROM[i]}</span>
+        <div>
+          <div class="sec-pos">${posLabel}</div>
+          <div class="sec-card-name">${cardName}</div>
+        </div>
+      </div>
+      <div class="sec-body">
+        <div class="sec-text">${text||'—'}</div>
+      </div>`;
+    container.appendChild(sec);
+  });
+}
+
+function showContact() {
+  const m = document.getElementById('contact-modal');
+  m.style.display = 'flex';
+}
+
+// ════════════════════════════════════════
+//  SUMMARY
+// ════════════════════════════════════════
+function buildSummary(){
+  if(!summariesData){return;}
+
+  // Determine majority energy type
+  const typeMap=summariesData.card_energy_type||{};
+  const typeCounts={positive:0,negative:0,chaotic:0,neutral:0};
+  drawnCards.forEach(c=>{
+    const t=typeMap[String(c.id)]||'neutral';
+    typeCounts[t]=(typeCounts[t]||0)+1;
+  });
+  // neutral counts as chaotic for summary purposes
+  typeCounts.chaotic=(typeCounts.chaotic||0)+(typeCounts.neutral||0);
+
+  let winner='chaotic';
+  if(typeCounts.positive>typeCounts.negative&&typeCounts.positive>typeCounts.chaotic)
+    winner='positive';
+  else if(typeCounts.negative>typeCounts.positive&&typeCounts.negative>typeCounts.chaotic)
+    winner='negative';
+
+  const variants=summariesData.summaries[winner]||[];
+  const v=pickVariant(variants);
+  const text=v?(lang==='zh'?v.zh:v.en):'';
+
+  const badgeLabels={
+    positive:{zh:'✦ 积极能量',en:'✦ Positive Energy'},
+    negative:{zh:'✦ 需要关注',en:'✦ Attention Needed'},
+    chaotic: {zh:'✦ 流动能量',en:'✦ Fluid Energy'},
+  };
+  const badgeClass={positive:'badge-positive',negative:'badge-negative',chaotic:'badge-chaotic'};
+
+  document.getElementById('summary-badge').innerHTML=
+    `<span class="summary-type-badge ${badgeClass[winner]}">${
+  document.getElementById('summary-text').textContent=text;
+}
+
+// ════════════════════════════════════════
+//  JEWELRY
+// ════════════════════════════════════════
+function showJewelry(){
+  if(!readingsData)return;
+  const section=document.getElementById('jewelry-section');
+  const grid=document.getElementById('jewelry-grid');
+  section.style.display='';
+
+  const picks=[];
+  drawnCards.forEach(c=>{
+    const e=readingsData.cards[String(c.id)];
+    const key=e?e.jewelry_key:'default';
+    if(!picks.includes(key))picks.push(key);
+  });
+  while(picks.length<2)picks.push('default');
+
+  const emojiMap={hope:'🌙',intuition:'💜',abundance:'💚',transformation:'🖤',
+    joy:'✨',mystery:'🔮',victory:'🟡',balance:'💗',default:'💎'};
+
+  grid.innerHTML=picks.slice(0,2).map(key=>{
+    const j=readingsData.jewelry[key]||readingsData.jewelry['default'];
+    const hasImg=j.img&&j.img.trim()!=='';
+    return `<div class="jewelry-card">
+      <div class="jewelry-img">${hasImg?`<img src="${j.img}" alt="${j.name_en}">`:(emojiMap[key]||'💎')}</div>
+      <div class="jewelry-name">${lang==='zh'?j.name_zh:j.name_en}</div>
+      <div class="jewelry-desc">${lang==='zh'?j.desc_zh:j.desc_en}</div>
+    </div>`;
+  }).join('');
+  setTimeout(()=>section.classList.add('in'),350);
+}
+
+// ════════════════════════════════════════
+//  PARTICLES
+// ════════════════════════════════════════
+function burst(x,y,n=14){
+  for(let i=0;i<n;i++){
+    const p=document.createElement('div');
+    p.className='particle';
+    const sz=Math.random()*5.5+2.5;
+    const ang=(i/n)*Math.PI*2+Math.random()*.4;
+    const dist=Math.random()*95+45;
+    const gold=Math.random()>.32;
+    p.style.cssText=`left:${x}px;top:${y}px;width:${sz}px;height:${sz}px;
+      background:${gold?'rgba(200,168,106,.88)':'rgba(42,36,32,.75)'};
+      --tx:translate(${Math.cos(ang)*dist}px,${Math.sin(ang)*dist}px);
+      animation-duration:${.72+Math.random()*.65}s`;
+    document.body.appendChild(p);
+    setTimeout(()=>p.remove(),1500);
+  }
+}
+</script>
+</body>
+</html>
