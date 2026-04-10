@@ -1,0 +1,97 @@
+{
+  "card_energy_type": {
+    "0":  "positive",
+    "1":  "positive",
+    "2":  "positive",
+    "3":  "positive",
+    "4":  "positive",
+    "5":  "neutral",
+    "6":  "positive",
+    "7":  "positive",
+    "8":  "positive",
+    "9":  "neutral",
+    "10": "chaotic",
+    "11": "neutral",
+    "12": "chaotic",
+    "13": "chaotic",
+    "14": "positive",
+    "15": "negative",
+    "16": "chaotic",
+    "17": "positive",
+    "18": "chaotic",
+    "19": "positive",
+    "20": "positive",
+    "21": "positive"
+  },
+
+  "summaries": {
+    "positive": [
+      {
+        "zh": "三张牌共同编织出一道明亮的显化之光。宇宙已将你的意图收入怀中，此刻你与显化的频率高度共鸣。继续保持这份敞开，你所渴望的正悄悄向你靠近。",
+        "en": "Three cards weave a luminous thread of manifestation. The universe has received your intention, and you are now in deep resonance with the frequency of your desires. Stay open — what you long for is already drawing near."
+      },
+      {
+        "zh": "牌阵呈现出一片澄明的能量场，过去、现在与未来正以和谐的方式对齐。你站在显化的黄金节点上，一切皆在最完美的时机次第展开。",
+        "en": "The spread reveals a field of luminous clarity. Past, present, and future are aligning in harmony. You stand at a golden node of manifestation — everything unfolds in the most perfect timing."
+      },
+      {
+        "zh": "宇宙正以温柔而坚定的方式回应你的心愿。这三张牌告诉你：你的能量是纯净的，你的意图是被听见的，你的显化之门已悄然开启。",
+        "en": "The universe responds to your wishes with gentle certainty. These three cards confirm: your energy is pure, your intention is heard, and the gate of your manifestation has quietly swung open."
+      },
+      {
+        "zh": "从过去到未来，一股持续涌动的丰盛能量贯穿你的牌阵。你不需要强求——你只需要继续相信，宇宙已经在为你铺就最美的道路。",
+        "en": "From past to future, a steady current of abundance flows through your spread. You need not force anything — simply keep believing. The universe is already paving the most beautiful road for you."
+      },
+      {
+        "zh": "这是一个充满祝福的牌阵。三张牌共同指向同一个信息：你正行走在属于你的显化之路上，宇宙在你身后，为你加持每一步。",
+        "en": "This is a blessed spread. All three cards point toward the same message: you are walking your own path of manifestation, and the universe stands behind you, amplifying every single step."
+      }
+    ],
+
+    "negative": [
+      {
+        "zh": "牌阵中有一些能量正在请求你的关注。某些隐藏的阻抗或信念正在悄悄消耗你的显化频率。此刻不是绝望的时候，而是向内审视的时候——那个阻碍你的，终将成为成就你的。",
+        "en": "Something in this spread calls for your attention. Hidden resistance or limiting beliefs may be quietly draining your manifestation frequency. This is not a moment for despair — it is an invitation to look within. What blocks you now will ultimately become what builds you."
+      },
+      {
+        "zh": "宇宙在通过这三张牌轻轻提醒你：有些旧有的模式，正在减缓你愿望落地的速度。放下那份执念与恐惧，才能让真正的显化能量重新流动。",
+        "en": "Through these three cards, the universe gently whispers: certain old patterns are slowing the arrival of your desires. Release the grip of attachment and fear, and allow the true current of manifestation to flow freely once more."
+      },
+      {
+        "zh": "这组牌面揭示了显化道路上的某种张力。能量尚未对齐，但这本身就是信息——宇宙在引导你停下来，重新校准你的意图与内心的真实渴望。",
+        "en": "This combination reveals a tension on your path of manifestation. The energies are not yet aligned — but this itself is guidance. The universe is inviting you to pause and recalibrate your intentions with your deepest, most authentic longing."
+      },
+      {
+        "zh": "牌阵提示你，此刻需要清理能量场。那些不再服务于你的信念与关系，是时候温柔而果断地放手了。只有清空，才能迎接新的显化。",
+        "en": "The spread signals a need for energetic clearing. The beliefs and connections that no longer serve you — it is time to release them, gently yet decisively. Only by emptying can you receive the new manifestation waiting for you."
+      },
+      {
+        "zh": "这三张牌一同指向一个深刻的功课：你内心深处是否真正相信你值得拥有你所渴望的？那份自我怀疑，比任何外在阻力都更有力地阻挡着显化的到来。",
+        "en": "These three cards together point to a profound lesson: do you truly believe, deep within, that you deserve what you desire? That self-doubt is more powerful than any outer obstacle in delaying the arrival of your manifestation."
+      }
+    ],
+
+    "chaotic": [
+      {
+        "zh": "这是一个充满张力与转化潜能的牌阵。宇宙并非在阻止你，而是在为你创造一个更深刻的蜕变。混沌之中，往往隐藏着最强大的显化种子。",
+        "en": "This is a spread charged with tension and transformative potential. The universe is not blocking you — it is creating the conditions for your deepest metamorphosis. Within chaos, the most powerful seeds of manifestation often lie hidden."
+      },
+      {
+        "zh": "三张牌呈现出一种流动的不确定，如同月光在水面上的倒影。这不是失控，而是宇宙在重新排列能量格局。保持柔软，变化就是你最大的盟友。",
+        "en": "The three cards present a flowing uncertainty — like moonlight reflected on shifting water. This is not chaos without direction. The universe is rearranging the energetic pattern. Stay fluid; change itself is your greatest ally."
+      },
+      {
+        "zh": "过去、现在与未来似乎在以一种神秘的方式交织。这组牌面告诉你：此刻不宜强行推动，而是静观其变，等待宇宙将所有线索汇集为一个清晰的方向。",
+        "en": "Past, present, and future appear to be weaving together in a mysterious way. These cards suggest: do not force movement now. Instead, observe with stillness, and wait for the universe to gather all threads into one clear direction."
+      },
+      {
+        "zh": "这是一个既包含挑战也蕴藏机遇的牌阵。你正站在一个十字路口，宇宙给了你选择的权力。无论哪条路，都将以其独特的方式引领你走向显化。",
+        "en": "This spread holds both challenge and opportunity in equal measure. You stand at a crossroads, and the universe has given you the power of choice. Whichever path you take will lead you toward manifestation in its own unique way."
+      },
+      {
+        "zh": "牌阵中的能量如同正在重组的星座——暂时看不清轮廓，但每一颗星都在移向属于它的位置。对这段迷雾保持信任，黎明终将以最意想不到的方式降临。",
+        "en": "The energy in this spread is like a constellation in the midst of rearranging — the outline is not yet clear, but every star is moving toward its rightful place. Trust this fog. Dawn will arrive in the most unexpected form."
+      }
+    ]
+  }
+}

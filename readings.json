@@ -1,0 +1,434 @@
+{
+  "cards": {
+    "0": {
+      "name_zh": "愚者", "name_en": "The Fool",
+      "energy": "new-beginnings", "jewelry_key": "default",
+      "past": [
+        { "zh": "过去你以一颗无畏的心踏上了旅途，那个选择看似鲁莽，实则是宇宙对你的秘密召唤。你放下了已知的一切，纵身跃入未知的光中。", "en": "In the past, you leaped into a journey with a fearless heart. What seemed reckless was the universe's secret summons. You released the known and fell willingly into the light of the unknown." },
+        { "zh": "有一段时光，你像清晨的风一样轻盈，不携带任何包袱，只携带一颗开放的心。那份纯粹的起点，是一切显化最珍贵的土壤。", "en": "There was a time you moved like the morning wind — carrying nothing but an open heart. That pure beginning was the most precious soil from which all manifestation grows." },
+        { "zh": "过去某个勇敢的时刻，你选择了信任，而非恐惧。那一步虽显稚嫩，却踏出了属于你的宇宙节奏，宇宙从那时起便一直为你铺路。", "en": "In a brave moment of your past, you chose trust over fear. That step seemed naive, yet it found your own cosmic rhythm — and the universe has been paving your path ever since." }
+      ],
+      "present": [
+        { "zh": "此刻你站在一个全新的起点。所有的可能性都在你面前盛开，像一片从未被踏足的雪地。不要问路该怎么走——只需迈出第一步，路会在你脚下生长。", "en": "Right now you stand at a brand new beginning. Every possibility blooms before you like untouched snow. Do not ask which way to go — simply take the first step, and the path will grow beneath your feet." },
+        { "zh": "宇宙此刻邀请你像孩子一样去看待世界——带着好奇，不带评判。那些你认为遥不可及的愿望，在这份轻盈的状态中，反而最容易成真。", "en": "The universe invites you right now to see the world as a child would — with curiosity and without judgment. The wishes you think are out of reach will manifest most easily in this state of lightness." },
+        { "zh": "现在是放下负担、重新出发的时刻。你不需要完整的计划，不需要万全的准备——显化有时只需要你愿意动身。", "en": "Now is the moment to shed your burdens and begin again. You need no complete plan, no perfect preparation — manifestation sometimes only needs your willingness to begin." }
+      ],
+      "future": [
+        { "zh": "未来将为你展开一段充满惊喜与奇遇的旅程。宇宙正在幕后为你编排一个你尚未能想象的故事，而你所需要的，只是保持那份开放。", "en": "The future holds a journey filled with surprise and wonder. The universe is orchestrating a story for you behind the scenes — one you cannot yet imagine. All you need is to stay open." },
+        { "zh": "崭新的篇章即将翻开。那些你以为遗失的机遇，将以完全不同的面貌重新降临，比你原本期待的更加美好。", "en": "A new chapter is about to turn. Opportunities you thought were lost will return in entirely different forms — more beautiful than anything you originally expected." },
+        { "zh": "未来的你将以更轻盈的灵魂，走进更广阔的现实。宇宙已经在前方的路上撒满了星光，等待你迈步去发现。", "en": "The future version of you will walk into a vaster reality with a lighter soul. The universe has already scattered starlight along the path ahead, waiting for you to step forward and discover it." }
+      ]
+    },
+    "1": {
+      "name_zh": "魔术师", "name_en": "The Magician",
+      "energy": "willpower", "jewelry_key": "victory",
+      "past": [
+        { "zh": "过去你曾经历一段意志力爆发的时期，你以一己之力调动了宇宙的资源，将脑海中的图像变为了现实。那是你力量最原始、最纯粹的一次证明。", "en": "In the past you experienced an explosion of willpower — you single-handedly mobilized the universe's resources and turned mental images into tangible reality. It was the purest, most primal proof of your power." },
+        { "zh": "有一段时间，你清晰地知道自己想要什么，并且每一个行动都在为那个目标精准地铺垫。那种心念合一的状态，是显化最高效的形态。", "en": "There was a time you knew exactly what you wanted, and every action precisely served that goal. That state of unified mind and movement is the most efficient form of manifestation." },
+        { "zh": "过去的你就像一位掌握了所有元素的炼金师，以意念为炉，以行动为火。那段经历永久地改变了你对自己力量的认知。", "en": "The past version of you was like an alchemist commanding all elements, using intention as furnace and action as flame. That experience permanently changed how you understand your own power." }
+      ],
+      "present": [
+        { "zh": "此刻天时地利人和皆已备齐。宇宙将所有工具都摆在了你面前，你唯一需要做的，是举起双手，开始创造。不要等待更合适的时机——这就是那个时机。", "en": "Right now the timing, conditions, and resources are all in place. The universe has laid every tool before you. All you need is to raise your hands and begin creating. Do not wait for a better moment — this is that moment." },
+        { "zh": "你的意志正处于最锐利的状态。那些曾经模糊的意图，如今已清晰得像水晶一样。以这份清明去发出你的显化信号，宇宙将精准接收。", "en": "Your will is at its sharpest edge right now. Those once-vague intentions are now as clear as crystal. Send your manifestation signal with this clarity, and the universe will receive it with precision." },
+        { "zh": "现在是将内在能量向外转化的关键窗口。你内心那道光，已经足够点亮你所渴望的一切现实——只需相信，只需出手。", "en": "Right now is a key window for turning inner energy outward. The light within you is already bright enough to illuminate every reality you desire — simply believe, and simply act." }
+      ],
+      "future": [
+        { "zh": "未来你将以令人惊叹的速度实现你的意图。你的显化能力将进入一个新的维度，你所创造的现实，将超越你此刻最大胆的想象。", "en": "In the future you will realize your intentions at breathtaking speed. Your manifestation ability will enter a new dimension, and the reality you create will surpass even your boldest imaginings of today." },
+        { "zh": "一段施展才华、全力创造的时期即将到来。宇宙正在为你安排一个展示真实力量的舞台，而那个舞台上的主角，只能是你。", "en": "A period of expressing your gifts and creating in full force is coming. The universe is arranging a stage for you to show your true power — and the only lead role on that stage belongs to you." },
+        { "zh": "未来的你将发现，那些你以为需要借助外力才能实现的愿望，其实一直以来都只需要你自己的意念。那时你将真正明白：你一直就是那个魔术师。", "en": "The future version of you will discover that wishes you thought required outside help were always only ever in need of your own intention. Then you will truly understand: you have always been the Magician." }
+      ]
+    },
+    "2": {
+      "name_zh": "女祭司", "name_en": "The High Priestess",
+      "energy": "intuition", "jewelry_key": "intuition",
+      "past": [
+        { "zh": "过去你曾有一段深度内省的时期，在外界的喧嚣中，你选择了与内在的沉默相伴。那些孤独的时光不是虚度——它们是宇宙在你内心播下的种子。", "en": "In the past you entered a period of deep inner reflection, choosing the company of inner silence over outer noise. Those solitary times were not wasted — they were seeds the universe quietly planted within you." },
+        { "zh": "曾经有一段时间，你的直觉如月光一般流淌，你能感受到那些语言无法触及的真相。那是你与更高智慧连接最深刻的一段旅程。", "en": "There was a time your intuition flowed like moonlight — you could feel truths that words could not reach. That was your deepest journey of connection with a higher wisdom." },
+        { "zh": "过去你曾以沉默守护过一个重要的秘密，无论是关于自己，还是关于世界。那份守护，是你灵性力量最隐秘的来源之一。", "en": "In the past you quietly guarded an important secret — perhaps about yourself, perhaps about the world. That guardianship is one of the most hidden sources of your spiritual strength." }
+      ],
+      "present": [
+        { "zh": "此刻你的直觉正处于最敏锐的状态。那些细微的预感、反复出现的念头、无来由的情绪涌动——都是宇宙在通过你的内在之眼传递信息。相信它们。", "en": "Right now your intuition is at its most acute. The subtle hunches, the recurring thoughts, the waves of emotion without apparent cause — these are the universe transmitting messages through your inner eye. Trust them." },
+        { "zh": "不必急于行动，此刻是倾听的时刻。在那个深不可测的内在之湖中，答案早已漂浮在水面，只等你静下心来，俯身去看。", "en": "There is no need to act in haste — this is a moment for listening. In the unfathomable inner lake within you, the answer already floats on the surface, waiting for you to still yourself and look." },
+        { "zh": "现在你的第三眼正在开启。那些你无法用逻辑解释的感知，往往才是最接近真相的向导。跟随你的内在罗盘，而非外在的声音。", "en": "Your third eye is opening right now. The perceptions you cannot explain with logic are often the truest guides. Follow your inner compass rather than the voices outside." }
+      ],
+      "future": [
+        { "zh": "未来一段神秘而深邃的知识将向你展开。那些隐藏在表象之下的真相，将一层一层地浮现，为你的显化之路提供最精准的指引。", "en": "In the future a mysterious and profound knowledge will unfold before you. Truths hidden beneath the surface will emerge layer by layer, offering the most precise guidance for your manifestation path." },
+        { "zh": "你的灵性感知将进入一个更高的维度。你将开始以一种难以言说的方式'知道'——不通过思考，而是通过存在本身。那是显化最深刻的形态。", "en": "Your spiritual perception will enter a higher dimension. You will begin to 'know' in a way that defies language — not through thinking, but through being itself. That is the most profound form of manifestation." },
+        { "zh": "未来你与宇宙之间的那条隐秘的线，将变得愈发清晰。那些仿佛来自另一个世界的指引，将以越来越具体的方式落入你的现实。", "en": "The hidden thread between you and the universe will grow increasingly clear. Those guidances that seem to arrive from another world will manifest in increasingly concrete ways within your reality." }
+      ]
+    },
+    "3": {
+      "name_zh": "皇后", "name_en": "The Empress",
+      "energy": "abundance", "jewelry_key": "abundance",
+      "past": [
+        { "zh": "过去你曾经历一段丰盛滋养的时光，爱与创造力在你的生命中如河流般流淌。你慷慨地给予，世界也以温柔回应。那段记忆，是你显化力量的根基。", "en": "In the past you lived through a season of lush nourishment — love and creativity flowing through your life like a river. You gave generously, and the world answered with tenderness. That memory is the root of your manifestation power." },
+        { "zh": "有一段时间，你与大地的能量深深相连，感受到生命本身的丰盛。那是你最接近皇后本质的时刻——慈悲、丰足、充满创造的生命力。", "en": "There was a time you were deeply connected to the earth's energy, feeling the abundance of life itself. That was when you were closest to the Empress essence — compassionate, plentiful, overflowing with creative life-force." },
+        { "zh": "过去你曾以一种母性的智慧滋养了某件事或某个人，无论那是一段关系、一个梦想还是你自己。那份付出，已经悄悄在宇宙中种下了丰盛的种子。", "en": "In the past you nurtured something or someone with a maternal wisdom — whether a relationship, a dream, or yourself. That care has quietly planted seeds of abundance throughout the universe." }
+      ],
+      "present": [
+        { "zh": "此刻你正处于一个丰盛的能量场中。你值得拥有你所渴望的一切——爱、财富、美好的一切。此刻最重要的功课是：允许自己去接收，而不只是付出。", "en": "Right now you are held within a field of abundance. You deserve everything you desire — love, wealth, beauty, all of it. The most important practice right now is simply allowing yourself to receive, not only to give." },
+        { "zh": "你的创造力正在以前所未有的方式涌现。无论你在哪个领域，皇后的能量都在告诉你：现在是播种的最佳时机，而且每一粒种子都将百倍发芽。", "en": "Your creativity is surging in ways it never has before. In whatever field you are working, the Empress energy speaks clearly: this is the finest season for planting, and every seed will sprout a hundredfold." },
+        { "zh": "现在是以感官去体验世界的时刻——品尝、触摸、感受，允许美好进入你的身体与灵魂。这不是奢侈，这是显化最高频率的状态：感恩当下的一切。", "en": "Right now is the moment to experience the world through your senses — taste, touch, feel, and allow beauty to enter your body and soul. This is not indulgence; it is the highest-frequency state of manifestation: pure gratitude for the present." }
+      ],
+      "future": [
+        { "zh": "未来你将迎来显著的丰盛显化，无论是在情感、物质还是创造力层面，都将迎来充分的滋养与回报。大地正在为你的种子积蓄力量。", "en": "In the future you will welcome a remarkable flourishing of abundance — emotionally, materially, creatively. The earth is gathering strength for your seeds." },
+        { "zh": "一段充盈而温柔的时期即将降临。你将感受到被爱围绕、被美所滋养，那是宇宙以皇后之名给你的礼物。", "en": "A rich and tender season is coming. You will feel surrounded by love and nourished by beauty — the universe's gift to you in the name of the Empress." },
+        { "zh": "未来的丰盛将以你意想不到的形式流入你的生命。敞开你的双手，也敞开你的心——宇宙从不吝啬对那些愿意接收的灵魂的给予。", "en": "The coming abundance will flow into your life in forms you did not expect. Open your hands and your heart — the universe is never stingy with souls who are willing to receive." }
+      ]
+    },
+    "4": {
+      "name_zh": "皇帝", "name_en": "The Emperor",
+      "energy": "authority", "jewelry_key": "victory",
+      "past": [
+        { "zh": "过去你曾以坚定的意志构建了某种结构。那份对秩序的坚守，为今日的你奠定了稳固的地基，让显化有了可以着陆的地方。", "en": "In the past you built a structure with unwavering determination. That commitment to order laid firm ground for the person you are today — giving manifestation a place to land." },
+        { "zh": "曾经有一段时间，你选择了稳定，而非飘逸；选择了原则，而非随性。那份严谨，是你最被低估的显化力量。", "en": "There was a time you chose stability over wandering, principle over impulse. That discipline is your most underestimated manifestation power." },
+        { "zh": "过去的你曾以父亲般的坚定保护过某些重要的事物，为它们创造了安全的边界。那份守护，至今仍以隐秘的方式为你的现实护航。", "en": "The past version of you protected something important with paternal steadiness, creating safe boundaries for it to grow. That guardianship still quietly steers your reality today." }
+      ],
+      "present": [
+        { "zh": "此刻你需要以更强的主导意识去掌控你的显化方向。设定清晰的目标，建立每日的意图仪式，让结构成为你意志的延伸，而非束缚。", "en": "Right now you are called to lead your manifestation with greater authority. Set clear goals, build daily intention rituals, and let structure become an extension of your will — not a constraint." },
+        { "zh": "现在是建立秩序的时机。混乱的能量场会分散你的显化信号，而清晰的结构，恰恰是宇宙最容易接收你意图的通道。", "en": "Now is the time to establish order. Chaotic energy scatters your manifestation signal, whereas clear structure is precisely the channel through which the universe most easily receives your intention." },
+        { "zh": "此刻你内心的那个国王需要站出来。不是以强力控制，而是以清明的判断和沉稳的气场，引领你的现实向你所渴望的方向移动。", "en": "Right now the king within you needs to step forward — not with forceful control, but with clear judgment and a steady presence, guiding your reality toward what you desire." }
+      ],
+      "future": [
+        { "zh": "未来你将以强大的主控能量实现你的目标，成为自己现实的建筑师。每一块砖，都将是你意志的具象化。", "en": "In the future you will achieve your goals with commanding energy, becoming the true architect of your own reality. Every brick will be a concrete expression of your will." },
+        { "zh": "一段稳固而辉煌的成就期即将展开。你建立的结构将开始结出果实，你的耐心与坚持将得到宇宙级别的回报。", "en": "A period of solid, magnificent achievement is about to unfold. The structures you have built will begin to bear fruit, and your patience and persistence will receive a cosmic-level return." },
+        { "zh": "未来你的掌控能力将进入新的高度。那些你曾觉得无从把握的局面，将在你越来越清明的意图面前，自然地走向你所期望的结果。", "en": "Your capacity for mastery will reach new heights in the future. Situations that once felt uncontrollable will naturally move toward the outcome you intend, as your intentions grow ever clearer." }
+      ]
+    },
+    "5": {
+      "name_zh": "教皇", "name_en": "The Hierophant",
+      "energy": "tradition", "jewelry_key": "default",
+      "past": [
+        { "zh": "过去某种传统、信仰或师承关系在你的生命中扮演了重要角色，它给了你坐标与归属。那份连结，是你灵性旅程最初的地基。", "en": "In the past a tradition, belief, or mentorship played a significant role in your life, giving you coordinates and a sense of belonging. That connection was the first foundation of your spiritual journey." },
+        { "zh": "曾经有一位引路人——也许是具体的人，也许是某本书、某种信仰——在你迷失的时候给了你一盏灯。那束光至今仍在你内心燃烧。", "en": "Once there was a guide — perhaps a person, perhaps a book or a belief — who offered you a lantern when you were lost. That light still burns within you today." },
+        { "zh": "过去你曾以虔诚的心学习某种智慧。无论你是否仍在那条路上，那段学习所留下的种子，已经深深扎根在你的显化能量之中。", "en": "In the past you studied a form of wisdom with sincere devotion. Whether or not you are still on that path, the seeds of that learning are already deeply rooted within your manifestation energy." }
+      ],
+      "present": [
+        { "zh": "此刻宇宙邀请你在传统智慧与个人真理之间找到平衡。不必完全抛弃旧有的信仰，也不必照单全收——找到那个真正与你灵魂共鸣的部分，就是最有力的显化土壤。", "en": "Right now the universe invites you to find balance between traditional wisdom and personal truth. You need not discard old beliefs entirely, nor accept them wholesale — find the part that truly resonates with your soul, and that becomes the most powerful soil for manifestation." },
+        { "zh": "也许是时候去寻找一位导师、一个社群，或者一种精神实践，来为你的显化旅程提供更坚实的支撑结构。智慧从不在孤独中独行。", "en": "Perhaps now is the time to seek a mentor, a community, or a spiritual practice that provides more solid scaffolding for your manifestation journey. Wisdom never walks in solitude." },
+        { "zh": "现在你被邀请去审视：哪些信念是真正属于你的，哪些只是别人给你的框架？真正的显化，从认清自己真实的信仰体系开始。", "en": "Right now you are invited to examine: which beliefs are truly your own, and which are simply frameworks others placed on you? True manifestation begins with knowing your own authentic belief system." }
+      ],
+      "future": [
+        { "zh": "未来你将找到一种更符合内在真理的精神实践方式，这将成为你显化能量最稳固的锚点。", "en": "In the future you will find a spiritual practice more aligned with your inner truth — one that becomes the most stable anchor for your manifestation energy." },
+        { "zh": "一段传授与被传授的美好时期即将到来。无论你是成为别人的导师，还是遇见了你的引路人，这段连结都将深刻地扩展你的显化格局。", "en": "A beautiful season of teaching and being taught is coming. Whether you become a guide for others or meet your own mentor, this connection will profoundly expand your manifestation landscape." },
+        { "zh": "未来你将在某种古老的智慧中发现与自己当下渴望的完美共鸣。那份古老与现代的交融，将为你打开一扇从未见过的显化之门。", "en": "In the future you will discover a perfect resonance between an ancient wisdom and your present desires. That fusion of old and new will open a manifestation door you have never seen before." }
+      ]
+    },
+    "6": {
+      "name_zh": "恋人", "name_en": "The Lovers",
+      "energy": "union", "jewelry_key": "balance",
+      "past": [
+        { "zh": "过去你面临过一个重要的抉择，那个决定不只改变了外在的境遇，更深刻地重塑了你对爱与连结的理解。那次选择，是宇宙对你信任度的一次测试。", "en": "In the past you faced a pivotal choice that not only changed your outer circumstances but profoundly reshaped your understanding of love and connection. That decision was the universe testing the depth of your trust." },
+        { "zh": "曾经有一段连结——无论是爱情还是深厚的友谊——让你深刻地感受到了合一的滋味。那份体验，已经永久地提升了你的显化频率。", "en": "There was a connection — whether romantic or a profound friendship — that let you deeply taste the feeling of union. That experience has permanently elevated your manifestation frequency." },
+        { "zh": "过去你曾经历过一段心与心的碰撞，那种被深深理解、被真实看见的感受，让你意识到：当两颗心同频时，显化会以加倍的速度发生。", "en": "In the past you experienced a collision of heart with heart — the feeling of being deeply understood and truly seen. That moment showed you: when two hearts resonate on the same frequency, manifestation happens at double speed." }
+      ],
+      "present": [
+        { "zh": "此刻你的显化能量与心轮紧密相连。当你处于爱与和谐的频率中，宇宙的回应将是最迅速的。让爱成为你最强大的显化引擎。", "en": "Right now your manifestation energy is deeply connected to your heart center. When you vibrate on the frequency of love and harmony, the universe responds most swiftly. Let love become your most powerful manifestation engine." },
+        { "zh": "现在是做出某个重要选择的时刻。那个选择不需要依靠逻辑——只需要倾听你心脏最深处的声音。那个声音，就是宇宙在通过你说话。", "en": "Now is the moment to make an important choice — one that needs no logic. Simply listen to the voice deepest in your heart. That voice is the universe speaking through you." },
+        { "zh": "此刻关系的能量正在你的显化场中占据重要位置。无论是与他人的关系还是与自己的关系，这份和谐或张力，都在塑造你此刻吸引的现实。", "en": "Right now the energy of relationship holds an important place in your manifestation field. Whether with others or with yourself, this harmony or tension is actively shaping the reality you are attracting at this moment." }
+      ],
+      "future": [
+        { "zh": "未来美好的连结将向你靠近，以你最意想不到的方式降临。宇宙已经在为两颗同频的心安排相遇，那份相遇将以爱的方式扩展你的显化版图。", "en": "In the future beautiful connections will draw near, arriving in the most unexpected ways. The universe is already arranging the meeting of resonant hearts — and that meeting will expand your manifestation landscape through love." },
+        { "zh": "一段深刻的心灵共鸣即将出现在你的生命里。那是宇宙为你精心安排的灵魂级别的馈赠，将以爱的方式加速你所有的显化进程。", "en": "A profound soul-resonance is about to appear in your life — a carefully arranged, soul-level gift from the universe that will accelerate every manifestation through the power of love." },
+        { "zh": "未来的你将在某段连结中发现一面镜子，照见你最真实的渴望。那面镜子不只是一个人——它是宇宙给你最完整的自我认知的礼物。", "en": "The future version of you will find a mirror in a connection that reflects your most authentic desires. That mirror is not only a person — it is the universe's gift of the most complete self-knowledge." }
+      ]
+    },
+    "7": {
+      "name_zh": "战车", "name_en": "The Chariot",
+      "energy": "victory", "jewelry_key": "victory",
+      "past": [
+        { "zh": "过去你经历了一场需要强大意志的胜利，你在重重阻碍中以铁一般的意志前行。那段胜利是你显化力量最闪光的证明，至今仍是你能量储备的一部分。", "en": "In the past you won a victory that demanded ironclad will, pressing forward through layer upon layer of obstacles. That triumph is the most brilliant proof of your manifestation power, and it remains part of your energy reserves today." },
+        { "zh": "有一段时间，你的方向感异常清晰，脚步坚定得如同没有什么能让你偏离轨道。那种对目标的笃定，是显化最无敌的形态。", "en": "There was a time your sense of direction was extraordinarily clear, your steps so steady that nothing could deflect you from your course. That unshakeable certainty toward a goal is the most invincible form of manifestation." },
+        { "zh": "过去你曾驾驭过某种强大而难以掌控的力量——无论是情绪、处境还是他人的期待——并以你的意志将其引向正确的方向。那份掌驭，是真正的显化能力的体现。", "en": "In the past you harnessed a powerful and difficult force — whether emotions, circumstances, or others' expectations — and steered it toward the right direction by sheer will. That mastery was a true expression of manifestation ability." }
+      ],
+      "present": [
+        { "zh": "此刻是全速推进你的显化计划的时刻。保持专注，不要让外界的喧嚣偏移你的轨道。胜利不是遥远的彼岸——它是下一个路口，就在那里等着你。", "en": "Right now is the moment to advance your manifestation plan at full speed. Stay focused — do not let the external noise deflect your course. Victory is not a distant shore; it is at the next turn, waiting there for you." },
+        { "zh": "现在你需要同时驾驭两种相反的能量——可能是热情与耐心，行动与等待，或是自信与谦逊。这两匹马共同向前，才能带你抵达你想去的地方。", "en": "Right now you need to simultaneously harness two opposing energies — perhaps passion and patience, action and waiting, or confidence and humility. Only when both horses run together will they carry you where you want to go." },
+        { "zh": "此刻你的意志力是你最有力的显化工具。那些试图动摇你的声音——无论来自内部还是外部——都是对你意志强度的测试，而非真正的阻碍。", "en": "Right now your willpower is your most potent manifestation tool. The voices trying to shake you — from within or without — are tests of your will's strength, not genuine obstacles." }
+      ],
+      "future": [
+        { "zh": "未来你将以令人目眩的速度实现突破。那些曾经阻挡你的能量，将在你越来越强大的意志面前土崩瓦解，为你的显化让出宽广的道路。", "en": "In the future you will achieve breakthroughs at dizzying speed. The forces that once blocked you will crumble before your ever-strengthening will, clearing a wide road for your manifestation." },
+        { "zh": "一段充满胜利与推进感的时期即将到来。你将感受到一种前所未有的动能，一种宇宙在你背后推动你向前的力量。", "en": "A season filled with victories and momentum is coming. You will feel a propulsive energy unlike any before — the feeling of the universe itself pushing you forward." },
+        { "zh": "未来的你将站在某个里程碑式的成就面前，回头看来时的路，才会真正明白：那些曾经的阻碍，都只是为了让你的胜利更加辉煌而存在的。", "en": "The future version of you will stand before a milestone achievement, and looking back along the path traveled, will finally understand: every obstacle along the way existed only to make the victory more magnificent." }
+      ]
+    },
+    "8": {
+      "name_zh": "力量", "name_en": "Strength",
+      "energy": "courage", "jewelry_key": "default",
+      "past": [
+        { "zh": "过去你以温柔而坚定的方式驯服了内心的某种恐惧或冲动，那不是压制，而是真正的和解。那份内在的和平，是你此后所有显化的基石。", "en": "In the past you tamed an inner fear or impulse with gentleness and resolve — not through suppression, but through genuine reconciliation. That inner peace became the cornerstone of all your future manifestations." },
+        { "zh": "曾经有一段时间，你在看似脆弱的外表下，展现出了令人震惊的内在韧性。那是你最真实的力量——不需要铠甲，不需要怒吼。", "en": "There was a time you revealed astonishing inner resilience beneath a seemingly fragile exterior. That was your most authentic strength — requiring neither armor nor roar." },
+        { "zh": "过去的你经历了某种需要勇气去正视的内在挑战，你没有逃跑，你选择了直面。那一次直面，已经在你的灵魂中留下了一道永久的光。", "en": "The past version of you faced an inner challenge that required courage to confront. You did not flee — you chose to face it. That choice left a permanent light in your soul." }
+      ],
+      "present": [
+        { "zh": "此刻你的内在力量正在以一种安静的方式觉醒。你不需要强迫，不需要控制——只需以爱和平静驾驭你的能量，显化将自然地在那份宁静中发生。", "en": "Right now your inner strength is awakening in a quiet way. You need neither force nor control — simply guide your energy with love and calm, and manifestation will unfold naturally within that stillness." },
+        { "zh": "现在是以柔克刚的时刻。那些你以为需要硬碰硬才能解决的问题，往往可以被一股充满智慧的温柔能量轻松化解，并为你的显化清路。", "en": "Right now is the moment for softness to overcome hardness. The problems you thought required head-on force can often be dissolved by a current of wise gentleness, clearing the path for your manifestation." },
+        { "zh": "此刻你被邀请去拥抱你内心那个最脆弱的部分，而不是继续压制它。那份被接纳的脆弱，将转化为你最强大的显化能量来源。", "en": "Right now you are invited to embrace your most vulnerable inner self rather than continue suppressing it. That welcomed vulnerability will transform into your most powerful source of manifestation energy." }
+      ],
+      "future": [
+        { "zh": "未来你将展现出令人惊叹的内在韧性。那些考验你的处境，不会打倒你——它们只会让你的显化力量更加炉火纯青。", "en": "In the future you will reveal astonishing inner resilience. The situations that test you will not defeat you — they will only temper your manifestation power to an ever-finer edge." },
+        { "zh": "一段以内在力量创造外在奇迹的时期即将到来。你将发现，真正的显化从不依赖外在条件——它始终源于那个不动如山的内在核心。", "en": "A period of creating outer miracles through inner strength is coming. You will discover that true manifestation never depends on outer conditions — it always arises from that immovable inner core." },
+        { "zh": "未来的你将以一种平静的气场影响你周围的现实，那不是强迫，而是吸引——你的内在光芒，将悄悄地把你渴望的一切引向你。", "en": "The future version of you will influence the surrounding reality with a calm presence — not through force, but through attraction. Your inner radiance will quietly draw everything you desire toward you." }
+      ]
+    },
+    "9": {
+      "name_zh": "隐者", "name_en": "The Hermit",
+      "energy": "wisdom", "jewelry_key": "intuition",
+      "past": [
+        { "zh": "过去你曾经历一段独处与沉淀的时期，在那份看似孤独的静默中，你找到了属于自己的内在之光。那道光从未熄灭，它一直在引领你。", "en": "In the past you passed through a period of solitude and settling, and within that seemingly lonely silence you found your own inner light. That light has never gone out — it has been guiding you all along." },
+        { "zh": "曾经你选择了从人群中退后一步，去寻找比热闹更深刻的东西。那份退后，不是逃避——那是你灵魂选择的最重要的充电方式。", "en": "Once you chose to step back from the crowd, seeking something deeper than noise. That withdrawal was not escape — it was your soul's most important way of recharging." },
+        { "zh": "过去有一段时间，你以沉默守护着某种深刻的认知，不急于分享，不急于被理解。那份对内在真理的尊重，是你显化能量最神圣的底色。", "en": "In the past there was a time you kept a profound insight in silence, in no hurry to share or to be understood. That reverence for inner truth is the most sacred foundation of your manifestation energy." }
+      ],
+      "present": [
+        { "zh": "此刻宇宙邀请你向内寻找所有问题的答案。暂时从外界的信息洪流中退出，在宁静中倾听你灵魂最深处那个古老的声音——它永远知道真正的路。", "en": "Right now the universe invites you to seek all answers within. Withdraw temporarily from the flood of external information, and in stillness listen to the ancient voice deepest in your soul — it always knows the true path." },
+        { "zh": "现在不是快速行动的时刻，而是深度思考的时刻。那盏内在的灯正在变得更亮，照见你现实中那些你尚未看清的部分，为你的显化提供最精准的地图。", "en": "Right now is not a time for swift action, but for deep contemplation. The inner lamp is growing brighter, illuminating the parts of your reality you have not yet clearly seen, providing the most precise map for your manifestation." },
+        { "zh": "此刻你需要的不是更多建议，而是更深的安静。放下所有的'应该'和'必须'，在那片空白中，你真实的渴望会自然浮现，为你的显化方向指明。", "en": "What you need right now is not more advice, but deeper silence. Release all the 'shoulds' and 'musts,' and in that emptiness, your authentic desires will naturally surface, pointing the direction of your manifestation." }
+      ],
+      "future": [
+        { "zh": "未来在某个安静的顿悟时刻，你将收到宇宙最珍贵的礼物——一种深入骨髓的智慧。那份智慧将彻底重塑你的显化格局，让你的意图变得更加纯净有力。", "en": "In the future, in a quiet moment of insight, you will receive the universe's most precious gift — a wisdom that reaches to the marrow. That wisdom will completely reshape your manifestation landscape, purifying and strengthening your intentions." },
+        { "zh": "你将进入一段以内在指引为航标的旅程。那些外界喧嚣的声音将逐渐消退，你内在那盏灯的光芒将越来越明亮，照亮你显化之路的每一个细节。", "en": "You will enter a journey navigated entirely by inner guidance. The clamor of outside voices will gradually fade, and your inner lamp's radiance will grow ever brighter, illuminating every detail of your manifestation path." },
+        { "zh": "未来某个看似平凡的独处时刻，将改变你对显化的整个理解。那个顿悟不会是轰轰烈烈的——它会像清晨第一道光，静静地，彻底地，照亮一切。", "en": "In the future a seemingly ordinary moment of solitude will transform your entire understanding of manifestation. That insight will not come with fanfare — it will arrive like the first light of dawn: quietly, completely, illuminating everything." }
+      ]
+    },
+    "10": {
+      "name_zh": "命运之轮", "name_en": "Wheel of Fortune",
+      "energy": "cycles", "jewelry_key": "default",
+      "past": [
+        { "zh": "过去你经历了命运的转折，那个看似偶然的变化背后，是宇宙精心排布的轮回。你在那次转折中失去了一些，也得到了一些——而那些得到的，才是真正属于你的。", "en": "In the past you stood at a turning of fate. Behind that seemingly chance shift lay the universe's carefully arranged cycle. You lost some things in that turning, and gained others — and what you gained was what was truly yours." },
+        { "zh": "曾经有一段时间，命运以一种无法预测的方式介入了你的生命，将一切都重新洗牌。那次洗牌虽然令人措手不及，却将你带到了你真正需要在的地方。", "en": "Once, fate intervened in your life in an unpredictable way, reshuffling everything. Though it caught you off guard, that reshuffling brought you exactly where you truly needed to be." },
+        { "zh": "过去你曾体验过一次命运的高峰或低谷，那种来自宇宙的巨大力量让你明白：生命不只是线性的，它是螺旋的，每一圈都在更高的维度上重复着相似的课题。", "en": "In the past you experienced a peak or valley of fate — a massive cosmic force that showed you: life is not simply linear, it is spiral, each revolution repeating similar lessons on a higher dimension." }
+      ],
+      "present": [
+        { "zh": "此刻命运的齿轮正在转动，你能感受到那种变化的气息，即使你尚未能看清它的方向。不要抗拒这股洪流——顺势而行，你的显化将乘着这股力量加速。", "en": "Right now the wheel of fate is turning. You can sense the air of change even if you cannot yet see its direction. Do not resist this current — move with it, and your manifestation will accelerate on this momentum." },
+        { "zh": "现在是一个充满可能性的节点，但也充满不确定。宇宙正在以它的方式排列所有的变量，你此刻最强大的显化行动，就是保持开放，对任何结果都说'是'。", "en": "Right now is a node full of possibility, but also full of uncertainty. The universe is arranging all its variables in its own way. The most powerful manifestation action you can take now is to stay open and say 'yes' to any outcome." },
+        { "zh": "命运的轮盘此刻正在你的显化场上运转。哪些事情是你能控制的，哪些需要交由宇宙安排——清晰地划分这两者，将让你的能量使用得更加精准有效。", "en": "The wheel of fate is spinning in your manifestation field right now. Clearly distinguishing what you can control from what must be left to the universe will let you deploy your energy with far greater precision and effect." }
+      ],
+      "future": [
+        { "zh": "未来一个重大的转机将在你最意想不到的时机出现，将你的生命翻转到一个更加辉煌的位置。幸运的能量正在聚集，请做好接收的准备。", "en": "In the future a major turning point will arrive at the most unexpected moment, flipping your life to a far more magnificent position. Fortunate energy is gathering — please be ready to receive it." },
+        { "zh": "命运正在酝酿一次对你有利的大转变。即使现在看起来一切都悬而未定，轮盘的每一转都在将你带向你显化旅程中最丰盛的章节。", "en": "Fate is brewing a great turn in your favor. Even if everything seems uncertain now, each revolution of the wheel is bringing you closer to the most abundant chapter of your manifestation journey." },
+        { "zh": "未来的某一刻，你将感受到命运以一种几乎神奇的方式将所有的碎片拼合在一起。那个时刻，你将真正明白：宇宙从未放弃对你的安排。", "en": "At a certain future moment you will feel fate piecing all the fragments together in an almost magical way. In that moment you will truly understand: the universe never stopped arranging things in your favor." }
+      ]
+    },
+    "11": {
+      "name_zh": "正义", "name_en": "Justice",
+      "energy": "balance", "jewelry_key": "balance",
+      "past": [
+        { "zh": "过去你经历了一段需要权衡与抉择的时期。你做出了诚实的选择，即使那个选择并不轻松。宇宙记得每一个诚实的选择，并以公正的方式回报。", "en": "In the past you navigated a period of weighing and choosing. You made honest choices, even when they were not easy. The universe remembers every honest choice, and it repays with justice." },
+        { "zh": "曾经有一段时间，你为了某种正确的事情发声或行动，也许只有你自己知道那有多难。那份勇气，已经以一种深刻的方式改变了你的显化频率。", "en": "There was a time you spoke or acted for something right, and perhaps only you know how difficult that was. That courage has profoundly altered your manifestation frequency." },
+        { "zh": "过去宇宙以一种你也许当时未曾理解的方式，校准了你生命中的某种失衡。那次校准，虽然过程或许漫长，但每一步都是精准的。", "en": "In the past the universe calibrated an imbalance in your life in a way you may not have understood at the time. That calibration, however lengthy, was precise in every step." }
+      ],
+      "present": [
+        { "zh": "此刻宇宙正在校准你的显化能量。保持言行如一，让你的意图与行动完全对齐——那种内外一致的状态，是最快速的显化通道之一。", "en": "Right now the universe is calibrating your manifestation energy. Keep your words and actions aligned — that state of complete inner-outer coherence is one of the fastest manifestation channels there is." },
+        { "zh": "现在是面对某个需要清晰判断的时刻。不要让情绪或惯性左右你的选择——以心灵的天平去衡量，宇宙将以同样的公正回应你的意图。", "en": "Right now is a moment calling for clear judgment. Do not let emotion or habit sway your choice — weigh it on the scales of your inner knowing, and the universe will respond to your intention with equal justice." },
+        { "zh": "此刻你的显化能量需要真实性作为基础。那些你一直告诉自己的半真半假的故事，是时候以更诚实的目光去审视了——真实，才是最有力的显化土壤。", "en": "Right now your manifestation energy needs authenticity as its foundation. The half-true stories you have been telling yourself — it is time to examine them with more honest eyes. Truth is the most powerful soil for manifestation." }
+      ],
+      "future": [
+        { "zh": "未来你将收到与你过去付出完全对等的回报。宇宙不会辜负任何真诚的显化意图，你所给予的，终将以公正的方式归还于你。", "en": "In the future you will receive returns that precisely match what you have given in the past. The universe never fails a sincere manifestation intention — what you have given will be returned to you in just measure." },
+        { "zh": "一段清明与公正的时期即将展开。那些曾经被误解或低估的努力，将在宇宙的天平上得到正确的重量，为你的显化带来实质性的回报。", "en": "A period of clarity and justice is about to unfold. The efforts that were once misunderstood or underestimated will be weighed correctly on the universe's scales, bringing tangible returns to your manifestation." },
+        { "zh": "未来你将以一种几乎令你自己都感到惊讶的方式，看见你的诚实与正直结出果实。宇宙的公正，永远比人类的时钟走得更慢、更准。", "en": "In the future you will see your honesty and integrity bear fruit in a way that surprises even yourself. The universe's justice always moves more slowly than a human clock — and always more accurately." }
+      ]
+    },
+    "12": {
+      "name_zh": "倒吊人", "name_en": "The Hanged Man",
+      "energy": "surrender", "jewelry_key": "intuition",
+      "past": [
+        { "zh": "过去你经历了一段被迫暂停的时期，那种悬而未决的无力感中，隐藏着一个珍贵的礼物——你以一个完全不同的视角，看见了你原本无法看见的真相。", "en": "In the past you experienced a forced pause. Within the powerlessness of that suspension hid a precious gift — you glimpsed truths you could never have seen from any other angle." },
+        { "zh": "曾经有一段时间，你的生命仿佛陷入了停顿，一切都在等待，什么都无法推进。那段等待不是惩罚，而是宇宙为你准备的最深刻的灵性课程。", "en": "There was a time your life seemed to fall into suspension — everything waiting, nothing advancing. That waiting was not punishment but the universe's most profound spiritual lesson prepared for you." },
+        { "zh": "过去你曾经历一种为了更大的善而主动放弃某些东西的时刻。那份牺牲，即使当时令你痛苦，也已经在宇宙中播下了最深沉的显化种子。", "en": "In the past you experienced a moment of willingly releasing something for a greater good. That sacrifice, however painful at the time, planted the most profound manifestation seeds in the universe." }
+      ],
+      "present": [
+        { "zh": "此刻宇宙邀请你放下执念，臣服于更大的智慧。不执着于结果的本身，而是完全信任宇宙的安排——这种反直觉的臣服，往往是最快到达的路。", "en": "Right now the universe invites you to release attachment and surrender to a greater wisdom. Non-attachment to specific outcomes — complete trust in the universe's arrangement — this counterintuitive surrender is often the fastest path." },
+        { "zh": "现在也许不是推进的时刻，而是暂停的时刻。那种你觉得'什么都没有在发生'的停滞感，其实是宇宙正在以你看不见的方式为你重新布局。", "en": "Right now may not be a time for pushing forward, but for pausing. That feeling of 'nothing is happening' is actually the universe rearranging things for you in ways you cannot yet see." },
+        { "zh": "此刻你被邀请以一种倒置的视角去看待你的显化旅程。那些你认为是阻碍的事情，从另一个角度看来，可能正是让你抵达目标的捷径。", "en": "Right now you are invited to view your manifestation journey from an inverted perspective. What you consider obstacles may, from another angle, be precisely the shortcuts leading you to your destination." }
+      ],
+      "future": [
+        { "zh": "未来在经历了短暂的等待之后，一个深刻的转化将会发生。那个你期待已久的显化，正在以最完美的方式成形——有时候，最好的礼物需要最长的包装时间。", "en": "In the future, after a brief waiting period, a profound transformation will occur. The manifestation you have long awaited is taking shape in the most perfect way — sometimes the finest gifts need the longest wrapping." },
+        { "zh": "你对臣服的修炼，将在未来结出令人意想不到的果实。你所放下的，将以一种更加升华的形态回归到你的生命里——更自由，更美，更真实。", "en": "Your practice of surrender will bear unexpected fruit in the future. What you released will return to your life in a more elevated form — freer, more beautiful, more true." },
+        { "zh": "未来的你将明白，那段'什么都没发生'的时光，实际上是宇宙有史以来为你做的最复杂、最精细的准备工作。那个准备的果实，将以你无法想象的方式落入你手中。", "en": "The future version of you will understand that the period when 'nothing seemed to happen' was actually the most complex, most delicate preparation the universe has ever done on your behalf. The fruit of that preparation will fall into your hands in ways you cannot imagine." }
+      ]
+    },
+    "13": {
+      "name_zh": "死神", "name_en": "Death",
+      "energy": "transformation", "jewelry_key": "transformation",
+      "past": [
+        { "zh": "过去你经历了一次深刻的蜕变，某些旧有的模式走到了终点。那个结束令你心痛，却也是一切新生的必要前提——没有冬天，便没有春天。", "en": "In the past you underwent a profound transformation — certain old patterns reached their end. That ending brought heartache, yet it was the necessary prerequisite for all new life. Without winter, there is no spring." },
+        { "zh": "曾经有什么死去了，无论是一段关系、一个身份，还是一种生活方式。那份死亡没有摧毁你——它释放了你，让你以一种全新的频率重新与宇宙连接。", "en": "Something once died — whether a relationship, an identity, or a way of life. That death did not destroy you — it liberated you, allowing you to reconnect with the universe on an entirely new frequency." },
+        { "zh": "过去你曾勇敢地面对过一次终结，没有回头，没有执念地留恋。那份离开的勇气，是你显化力量中最被低估的一面。", "en": "In the past you bravely faced an ending without looking back, without clinging. The courage to leave is the most underestimated facet of your manifestation power." }
+      ],
+      "present": [
+        { "zh": "此刻是彻底放下旧有能量的时刻。那些不再服务于你的信念、关系或习惯，宇宙在通过这张牌告诉你：放手吧，为新的显化腾出空间。", "en": "Right now is the moment to fully release old energy. The beliefs, relationships, or habits that no longer serve you — the universe, through this card, is telling you: let go, and make space for the new manifestation." },
+        { "zh": "你站在一次深刻蜕变的门槛上。你感受到那种对未知的恐惧，是正常的——但那扇门的另一侧，是比你现在能想象的更加辉煌的现实。", "en": "You stand at the threshold of a profound transformation. The fear of the unknown you feel is natural — but on the other side of that door lies a reality more magnificent than anything you can currently imagine." },
+        { "zh": "此刻某种旧有的能量模式正在达到它的自然终点。不要试图延续它——让它优雅地结束，为那个更真实的你，以及那个你更真实的显化，创造入场的空间。", "en": "Right now a certain old energy pattern is reaching its natural end. Do not try to extend it — let it end with grace, and create entrance space for the more authentic you, and the more authentic manifestation that belongs to you." }
+      ],
+      "future": [
+        { "zh": "未来一段令人振奋的新生将展开在你面前。那个经历了蜕变的你，将以一种全新的频率吸引全新的现实——比以前的任何一个版本都更接近你真正的渴望。", "en": "In the future an exhilarating renewal will unfold before you. The transformed version of you will attract a brand new reality on a brand new frequency — closer to your true desires than any previous version ever was." },
+        { "zh": "那场必要的蜕变之后，你将遇见一个让你惊喜的自己。那个自己比你现在所能想象的更加自由、更加完整，也更加有力量去显化你真正想要的一切。", "en": "After the necessary transformation, you will meet a version of yourself that surprises you. That self is freer, more whole, and more powerful in manifesting everything you truly want than anything you can currently imagine." },
+        { "zh": "未来的重生是真实的，它不只是一个比喻。那个旧的自己将以一种体面而慈悲的方式被放下，而那个新的你，将以前所未有的清明去迎接你的显化。", "en": "The future rebirth is real — it is not merely a metaphor. The old self will be released with dignity and compassion, and the new you will meet your manifestation with a clarity never experienced before." }
+      ]
+    },
+    "14": {
+      "name_zh": "节制", "name_en": "Temperance",
+      "energy": "harmony", "jewelry_key": "balance",
+      "past": [
+        { "zh": "过去你在混沌中找到了平衡，以耐心与智慧调和了生命中看似矛盾的力量。那份从容的炼金术，是你至今仍在受益的内在宝藏。", "en": "In the past you found balance within chaos, tempering seemingly contradictory forces with patience and wisdom. That serene alchemy is an inner treasure you are still benefiting from today." },
+        { "zh": "曾经有一段时间，你以一种优雅的耐心等待着正确时机的到来，既没有急于求成，也没有放弃等待。那份等待的艺术，是显化最被低估的秘诀之一。", "en": "There was a time you waited for the right moment with elegant patience — neither rushing to force outcomes nor giving up the wait. That art of waiting is one of manifestation's most underestimated secrets." },
+        { "zh": "过去你曾以一种缓慢而持续的方式，将两种截然不同的能量或现实调和在一起。那份和谐的创造，是你灵魂最独特的才能之一。", "en": "In the past you slowly and steadily blended two very different energies or realities together. That harmonious creation is one of your soul's most distinctive gifts." }
+      ],
+      "present": [
+        { "zh": "此刻你的显化能量需要耐心与节奏。不急不缓地推进，宇宙正在进行精密的能量调配——就像一位炼金师在调配最精妙的配方，每一步都不能省略。", "en": "Right now your manifestation energy needs patience and rhythm. Advance steadily, without rushing or dragging — the universe is making precise energetic adjustments, like an alchemist blending the most intricate formula, where no step can be skipped." },
+        { "zh": "现在是将两股看似对立的力量整合为一的时刻。你的显化不需要非此即彼的选择——有时候，最美好的结果，恰恰诞生于两种可能的融合之中。", "en": "Right now is the moment to integrate two seemingly opposing forces into one. Your manifestation does not require an either/or choice — sometimes the most beautiful outcome is born precisely from the fusion of two possibilities." },
+        { "zh": "此刻你被邀请去流动，而非执着。像水一样，以最自然的方式流经你显化之路上的每一块石头，水不会与石头争，却能将最坚硬的石头磨圆。", "en": "Right now you are invited to flow rather than hold on. Like water, move through every stone on your manifestation path in the most natural way. Water does not fight stone — yet it is water that eventually rounds the hardest rock." }
+      ],
+      "future": [
+        { "zh": "未来你将以优雅的方式抵达你的目标。那种不温不火却势不可挡的显化力量，将令所有人——包括你自己——刮目相看。", "en": "In the future you will reach your goals with elegant grace. That steady, unstoppable manifestation power will leave everyone — including yourself — in quiet awe." },
+        { "zh": "一段充满和谐与流动的美好时期即将到来。你将感受到生命中那种久违的'恰到好处'——不是最快的，却是最美的。", "en": "A beautiful period full of harmony and flow is coming. You will feel the long-missed sense of 'just right' in your life — not the fastest, but the most beautiful." },
+        { "zh": "未来的显化将以一种渐进而深刻的方式发生，如同黎明，不是突然降临，而是一点一点地将黑暗转化为光。当光完全到来时，你会发现它其实一直都在路上。", "en": "The future manifestation will occur in a gradual and profound way — like dawn, not arriving suddenly, but transforming darkness into light little by little. When the light is fully present, you will realize it was always already on its way." }
+      ]
+    },
+    "15": {
+      "name_zh": "恶魔", "name_en": "The Devil",
+      "energy": "liberation", "jewelry_key": "transformation",
+      "past": [
+        { "zh": "过去你曾陷入某种依赖或限制性信念的束缚中，也许是外人看不见的链条。那段经历让你以一种深刻的方式认清了：是什么在暗中阻碍你的显化。", "en": "In the past you were caught in some form of dependency or limiting belief — perhaps chains invisible to others. That experience showed you in the most profound way: what has been silently obstructing your manifestation." },
+        { "zh": "曾经有某种力量——无论是恐惧、执念，还是某段关系——让你相信自己比实际上更小、更受限。认清那个幻象，是你显化旅程中最勇敢的一步。", "en": "There was a force — fear, obsession, or a certain relationship — that made you believe you were smaller and more limited than you truly are. Seeing through that illusion was the bravest step in your manifestation journey." },
+        { "zh": "过去你与某种黑暗或诱惑近距离相处过，那不是你的污点，而是你的课题。你从那段经历中学到的，是比任何光明时刻都更深刻的自我认知。", "en": "In the past you existed in close proximity to a certain darkness or temptation. That is not a stain — it is your lesson. What you learned from that experience is a self-knowledge more profound than any moment of light." }
+      ],
+      "present": [
+        { "zh": "此刻你正站在打破枷锁的关键节点上。审视那些你认为'不可能'、'做不到'、'我就是这样'的信念——每一个都是可以松开的链条，每一个链条的松开，都会加速你的显化。", "en": "Right now you stand at a pivotal moment for breaking free. Examine every belief labeled 'impossible,' 'can't do,' or 'this is just who I am' — each one is a chain that can be loosened, and each loosened chain accelerates your manifestation." },
+        { "zh": "现在是直视恐惧的时刻。那个你一直在逃避的，无论是某种情绪、某段关系还是某个真相，只要你愿意正视它，它就会失去对你显化能量的控制。", "en": "Right now is the moment to look fear directly in the eye. Whatever you have been avoiding — an emotion, a relationship, a truth — the moment you are willing to face it, it loses its grip on your manifestation energy." },
+        { "zh": "此刻你被邀请去质疑那些你从未质疑过的'现实'。那些你认为是不可改变的外在限制，有多少其实只是你内心信念系统的投影？答案，将打开你从未想象过的显化空间。", "en": "Right now you are invited to question the 'realities' you have never questioned. How many of the external limitations you consider unchangeable are actually just projections of your inner belief system? The answer will open manifestation space you never imagined possible." }
+      ],
+      "future": [
+        { "zh": "未来当你彻底解除那些限制性的能量模式，一种前所未有的自由感将涌入你的生命。那时你会发现，你一直渴望的显化其实从未真正遥不可及，只是你没有相信它可以发生在你身上。", "en": "In the future, as you fully dissolve those limiting energy patterns, an unprecedented freedom will flood your life. Then you will discover: the manifestation you always desired was never truly out of reach — you simply did not yet believe it could happen to you." },
+        { "zh": "你的解放是真实的，而且比你预想的更近。那些你以为需要一辈子才能放下的链条，将在你决定放手的那一刻，轻轻脱落，化为成就你的力量。", "en": "Your liberation is real, and closer than you imagine. The chains you thought would take a lifetime to release will, in the moment you decide to let go, fall away lightly and transform into the very power that elevates you." },
+        { "zh": "未来的你将站在一片全新的、充满可能性的旷野上，那是你亲手挣脱旧有枷锁之后的世界。那份自由，将以一种惊人的方式加速你所有意图的显化。", "en": "The future version of you will stand in a brand new wilderness full of possibility — the world that exists after you have broken free of the old chains by your own hand. That freedom will accelerate the manifestation of every intention at a breathtaking pace." }
+      ]
+    },
+    "16": {
+      "name_zh": "高塔", "name_en": "The Tower",
+      "energy": "breakthrough", "jewelry_key": "transformation",
+      "past": [
+        { "zh": "过去你经历了一次意料之外的崩塌，那让你措手不及的时刻，实则是宇宙在拆除你生命中那些阻挡真实显化的虚假结构。崩塌之后，才有了真正属于你的地基。", "en": "In the past you experienced an unexpected collapse that caught you completely off guard. In truth, the universe was demolishing the false structures in your life that were blocking genuine manifestation. Only after the collapse could the foundation truly belonging to you be laid." },
+        { "zh": "曾经一道闪电划破了你以为稳固的现实，留下了一个你不得不重建的空间。那道裂缝不是毁灭——那是宇宙打开的一扇窗，让真正的光第一次照进来。", "en": "Once, a lightning bolt split the reality you thought was solid, leaving a space you had to rebuild. That crack was not destruction — it was a window the universe opened, letting genuine light in for the first time." },
+        { "zh": "过去的那场剧变，以一种痛苦的方式让你看见了自己内心的真实结构——那些稳固的部分与那些脆弱的部分。那场看见，是你显化力量最深沉的来源之一。", "en": "That past upheaval showed you in a painful way the true inner structure of yourself — the solid parts and the fragile parts. That seeing is one of the deepest sources of your manifestation power." }
+      ],
+      "present": [
+        { "zh": "此刻那些动荡的能量正在转化为突破的契机。不要害怕眼前的变化——这是你显化之路上的必要清场，旧有的不倒下，新的便没有立锥之地。", "en": "Right now those turbulent energies are transforming into opportunities for breakthrough. Do not fear the changes before you — this is the necessary clearing on your manifestation path. Without the old falling, the new has nowhere to stand." },
+        { "zh": "现在也许有什么正在倒塌，那种崩塌的感觉令人不安。但宇宙从不拆除你真正需要的——它只是在清除那些阻挡你更大愿景实现的旧有建筑。", "en": "Something may be collapsing right now, and that feeling of collapse is unsettling. But the universe never demolishes what you truly need — it only clears the old structures blocking the realization of your greater vision." },
+        { "zh": "此刻是直面真相的时刻，无论那个真相多么令你震惊。越早看清楚，你就能越早在一个更真实的基础上重建你的显化意图。", "en": "Right now is the moment to face the truth, however shocking it may be. The sooner you see clearly, the sooner you can rebuild your manifestation intentions on a more authentic foundation." }
+      ],
+      "future": [
+        { "zh": "未来在经历了这场风暴之后，你将站在更坚实的地基上重建。你所显化的新现实，将比你失去的任何东西都更加辉煌——因为这次，它是建立在真实之上的。", "en": "In the future, after this storm, you will rebuild on far more solid ground. The new reality you manifest will surpass in brilliance anything you have lost — because this time, it is built on truth." },
+        { "zh": "那场被迫的破坏，正在为你酝酿一个更大的奇迹。宇宙正在以令人不安的方式爱你——它不允许你继续住在一个太小的房子里。", "en": "The forced destruction is brewing a greater miracle for you. The universe is loving you in unsettling ways — it will not allow you to keep living in a house that has grown too small for you." },
+        { "zh": "未来的重建将超越你的想象。你不只是在修复旧有的——你正在创造一个从未存在过的新现实。那个新现实，才是你真正意义上的显化家园。", "en": "The future reconstruction will surpass your imagination. You are not merely repairing the old — you are creating a new reality that has never existed before. That new reality is your manifestation home in the truest sense." }
+      ]
+    },
+    "17": {
+      "name_zh": "星星", "name_en": "The Star",
+      "energy": "hope", "jewelry_key": "hope",
+      "past": [
+        { "zh": "过去即使在最黑暗的时刻，你也没有放弃希望那颗星的光。也许你看不见它，但你依然向着它前行。那份在黑暗中的信仰，是宇宙给你最珍贵的认证。", "en": "In the past, even in the darkest of moments, you never abandoned hope of the star's light. Perhaps you could not see it, but you still moved toward it. That faith in the darkness is the universe's most precious recognition of you." },
+        { "zh": "曾经某个夜晚，你以疗愈与宽恕轻轻抚慰了某个伤口。那份温柔的自我救赎，是你显化能量最神圣的泉源之一。", "en": "One night you gently tended a wound with healing and forgiveness. That tender self-redemption is one of the most sacred wellsprings of your manifestation energy." },
+        { "zh": "过去你曾经历一段在黑暗后涌现的平静——那种劫后余生的宁静，让你第一次真实地感受到了宇宙对你的托举。那份感受，已经永久地改变了你与宇宙的关系。", "en": "In the past you experienced a calm that surfaced after darkness — the serenity of having survived. For the first time you genuinely felt the universe holding you up. That feeling permanently changed your relationship with the universe." }
+      ],
+      "present": [
+        { "zh": "此刻你正被宇宙最温柔的能量所环绕。你的显化意图正在以星光的频率向外发散，疗愈与丰盛正在向你流来，就像夜空中的星光，缓慢却从未间断。", "en": "Right now you are surrounded by the universe's most tender energy. Your manifestation intentions are radiating outward at the frequency of starlight, and healing and abundance are flowing toward you — like starlight in the night sky, slow but never ceasing." },
+        { "zh": "现在是滋养希望的时刻。那个你曾经以为已经熄灭的愿望，其实只是在等待一个温柔的信号——而那个信号，就是你此刻愿意再次相信的心。", "en": "Right now is the moment to nourish hope. The wish you thought had gone out was only waiting for a gentle signal — and that signal is the heart that is willing to believe again, right now, in this moment." },
+        { "zh": "此刻的你值得被疗愈，值得被爱，值得得到你所渴望的一切。宇宙通过这张牌告诉你：不要再缩小自己，让那颗星的光完全照进你的现实。", "en": "Right now you deserve to be healed, to be loved, to receive everything you desire. The universe is telling you through this card: stop making yourself smaller. Let the star's full light into your reality." }
+      ],
+      "future": [
+        { "zh": "未来你将迎来一段充满希望与灵感的美好时期。你长久以来所守护的那个愿景，正在以一点一点、几乎难以察觉的方式，成为你的现实。", "en": "In the future you will enter a beautiful period filled with hope and inspiration. The vision you have long protected is becoming your reality, little by little, in ways almost too subtle to notice." },
+        { "zh": "那颗你一直追随的星，正在变得越来越近、越来越亮。未来的某一刻，你将伸出手，真实地触到它——那个时刻，将是你显化旅程中最美丽的礼物。", "en": "The star you have always followed is drawing nearer and growing brighter. At a certain future moment you will reach out your hand and truly touch it — and that moment will be the most beautiful gift of your entire manifestation journey." },
+        { "zh": "未来的光是真实的，而且它正在朝你走来。无论此刻的夜有多深，星光总是在路上——而属于你的那道光，从来没有停止前进。", "en": "The coming light is real, and it is walking toward you. No matter how deep tonight's darkness, starlight is always in transit — and the light that belongs to you has never stopped moving forward." }
+      ]
+    },
+    "18": {
+      "name_zh": "月亮", "name_en": "The Moon",
+      "energy": "mystery", "jewelry_key": "mystery",
+      "past": [
+        { "zh": "过去你曾穿越一段充满迷雾与不确定的时光，那些隐藏的恐惧在暗处低语，令你难以辨清真相与幻象。但你依然前行，那份在迷雾中前行的勇气，是你灵魂深处最隐秘的力量。", "en": "In the past you traversed a time thick with mist and uncertainty, hidden fears whispering in the dark, making it hard to distinguish truth from illusion. Yet you kept moving, and that courage to advance through fog is the most hidden power deep in your soul." },
+        { "zh": "曾经你与你的梦境、直觉或潜意识有过一段深刻的对话。那段对话所留下的印记，至今仍在以微妙的方式影响着你吸引现实的方式。", "en": "Once you had a deep dialogue with your dreams, intuition, or subconscious. The impressions left by that dialogue still subtly influence the way you attract reality today." },
+        { "zh": "过去有什么在暗中运作，也许是你不完全理解的，也许是你刻意回避的。那个在月光下投下阴影的东西，是你显化旅程中最需要被照亮、被整合的部分。", "en": "In the past something operated in the shadows — perhaps something you didn't fully understand, or deliberately avoided. That which casts shadows in the moonlight is the part of your manifestation journey most needing to be illuminated and integrated." }
+      ],
+      "present": [
+        { "zh": "此刻潜意识的能量正在浮出水面。留意你的梦境、留意那些无缘无故升起的情绪、留意那些你觉得'没道理'的直觉感知——它们都是宇宙给你的加密信息。", "en": "Right now subconscious energies are surfacing. Pay attention to your dreams, to emotions that arise for no apparent reason, to the intuitive perceptions you feel 'make no sense' — they are all encrypted messages from the universe to you." },
+        { "zh": "现在不是依赖逻辑的时候，而是跟随感受的时候。那个没有理由的'感觉'，往往比任何分析都更直接地指向你真实的显化路径。", "en": "Right now is not a time for relying on logic, but for following feeling. That 'sense' without reason often points more directly to your true manifestation path than any analysis could." },
+        { "zh": "此刻的现实中，可能有一些事情并非表面所呈现的那样。月亮提醒你：不要仅凭眼前所见就做出判断，那些在暗中悄悄成形的，可能才是最真实的显化。", "en": "Right now things in your reality may not be as they appear on the surface. The Moon reminds you: do not judge by what is visible alone. What is quietly taking shape in the shadows may be the most authentic manifestation of all." }
+      ],
+      "future": [
+        { "zh": "未来随着迷雾逐渐消散，你将看见一条越来越清晰的显化之路。那些曾经让你困惑的谜题，将在月光的温柔照耀下，一一为你解开。", "en": "In the future, as the mist gradually lifts, you will see a clearer and clearer manifestation path. The puzzles that once confused you will be gently unveiled one by one in the moonlight." },
+        { "zh": "那个隐藏在月亮背面的真相，将在不久的将来向你显现。那个真相不会令你恐惧——它只会让你自由，让你的显化以前所未有的方式向前跃进。", "en": "The truth hidden on the far side of the moon will reveal itself to you in the not-too-distant future. That truth will not frighten you — it will only set you free, and propel your manifestation forward in a way never before possible." },
+        { "zh": "未来的你将学会在不确定中安住，将迷雾本身视为一种保护，而非威胁。在那种安住的状态中，你将发现，显化从来不需要完全的清晰——它只需要你的信任。", "en": "The future version of you will learn to rest at ease within uncertainty, seeing the mist itself as protection rather than threat. In that resting, you will discover that manifestation never needed complete clarity — it only ever needed your trust." }
+      ]
+    },
+    "19": {
+      "name_zh": "太阳", "name_en": "The Sun",
+      "energy": "joy", "jewelry_key": "joy",
+      "past": [
+        { "zh": "过去你曾拥有过一段充满活力与纯粹喜悦的时光，那份光芒至今仍是你能量库中最明亮的记忆。那段时光提醒你：显化最高的频率，永远是喜悦本身。", "en": "In the past you lived through a time of vitality and pure joy — that radiance is still the brightest memory in your energy reserves today. That time reminds you: the highest manifestation frequency is always joy itself." },
+        { "zh": "曾经有一段时间，你活得透明而明亮，没有遮掩，没有防御，只是真实而充满光地存在着。那种存在的方式，是你内心深处一直在渴望回归的状态。", "en": "There was a time you lived transparently and brightly — without concealment, without defense, simply existing truthfully and full of light. That way of being is a state your heart has always been longing to return to." },
+        { "zh": "过去你曾体验过那种'一切都是对的'的感觉，就像站在阳光正中的时刻。那不只是偶然的好运，那是你与宇宙最高频率完美共鸣时的样子。", "en": "In the past you experienced that feeling of 'everything is right' — like standing in the exact center of sunlight. That was not merely lucky coincidence; it was you in perfect resonance with the universe's highest frequency." }
+      ],
+      "present": [
+        { "zh": "此刻是生命中最充满光芒的时刻之一。你的显化能量正处于巅峰状态——大胆去梦，大声去要求，尽情去接收。宇宙此刻正在以最慷慨的方式回应你。", "en": "Right now is one of the most radiant moments of your life. Your manifestation energy is at its peak — dream boldly, ask openly, receive fully. The universe right now is responding to you with its most generous hand." },
+        { "zh": "现在是让喜悦成为你的主频率的时刻。那些让你快乐的事、那些让你发光的人、那些让你感受到生命之美的瞬间——多给它们一点时间，它们是你最强大的显化加速器。", "en": "Right now is the moment to make joy your dominant frequency. The things that make you happy, the people who make you glow, the moments that let you feel the beauty of being alive — give them more of your time. They are your most powerful manifestation accelerators." },
+        { "zh": "此刻的你有一种特别的魔力：你的喜悦本身就在吸引更多值得喜悦的现实。不要压抑它，不要觉得它'太好以至于不真实'——允许自己完全活在这份光中。", "en": "Right now you possess a special magic: your joy itself is attracting more reality worthy of joy. Do not suppress it, do not feel it is 'too good to be real' — allow yourself to live fully in this light." }
+      ],
+      "future": [
+        { "zh": "未来光明与成功将如阳光般温暖而真实地照耀你。那些你一直渴望实现的愿望，将在充满喜悦的高频中轻盈而自然地落入现实。", "en": "In the future light and success will shine on you warmly and truly, like sunlight. The wishes you have long desired to realize will land lightly and naturally into reality within the high frequency of joy." },
+        { "zh": "一段充满祝福与成就的黄金时期正在向你走来。那不是侥幸，那是你长久以来以喜悦为频率所播下的种子，终于迎来了最盛大的收获季节。", "en": "A golden period full of blessings and achievements is walking toward you. That is not luck — it is the seeds you have long planted on the frequency of joy, finally arriving at their most magnificent harvest season." },
+        { "zh": "未来那个最明亮版本的你即将出现。那个你将以一种令所有人都感受到的方式发光——不是表演，而是真实的存在。那份光，将以它独特的方式，为你吸引你最渴望的一切。", "en": "The most radiant version of you is about to emerge. That you will shine in a way everyone around you can feel — not as performance, but as authentic being. That light will, in its unique way, draw to you everything you most desire." }
+      ]
+    },
+    "20": {
+      "name_zh": "审判", "name_en": "Judgement",
+      "energy": "awakening", "jewelry_key": "hope",
+      "past": [
+        { "zh": "过去你曾经历一次深刻的觉醒，某种更高维度的召唤穿透了日常的迷雾，让你的灵魂深处某个沉睡的部分，突然睁开了眼睛。那次觉醒，改变了你与显化的整个关系。", "en": "In the past you experienced a profound awakening — a higher-dimensional calling that pierced the everyday fog and caused a sleeping part deep within your soul to suddenly open its eyes. That awakening transformed your entire relationship with manifestation." },
+        { "zh": "曾经有一个时刻，你听见了一个你无法再忽视的召唤。那个召唤不一定是轰轰烈烈的，它可能只是一个低语——但那个低语改变了一切。", "en": "Once there was a moment when you heard a calling you could no longer ignore. That calling was not necessarily loud and dramatic — it may have been only a whisper. But that whisper changed everything." },
+        { "zh": "过去你以某种方式回应了宇宙的呼唤，即使那意味着放弃某些安全感或旧有的身份。那份回应的勇气，是你显化旅程中最重要的转折点之一。", "en": "In the past you answered the universe's call in some way, even if it meant releasing certain securities or old identities. The courage of that response is one of the most important turning points in your entire manifestation journey." }
+      ],
+      "present": [
+        { "zh": "此刻宇宙正在召唤你站上更高的舞台。你感受到了那股召唤，你也感受到了那份犹豫——那是正常的。但宇宙告诉你：你已经准备好了，只需要回应。", "en": "Right now the universe is calling you onto a higher stage. You can feel that calling, and you can feel the hesitation — that is natural. But the universe is telling you: you are ready. You only need to respond." },
+        { "zh": "现在是一个重要的重新评估的时刻。那些你过去认同的身份、信念或关系，是否仍然真实地反映了你此刻的灵魂？只有诚实地回答这个问题，才能解锁下一个维度的显化。", "en": "Right now is an important moment of re-evaluation. Do the identities, beliefs, and relationships you once claimed still authentically reflect your soul as it is right now? Only by answering this question honestly can you unlock the next dimension of manifestation." },
+        { "zh": "此刻你被邀请去告别那个'过去的你'，以一种充满尊重与感恩的方式。那个过去的你完成了它的使命——现在是那个更大的你走上台前的时候了。", "en": "Right now you are invited to bid farewell to the 'past you' with full respect and gratitude. That past version of you completed its mission — now it is time for the larger version of you to step forward." }
+      ],
+      "future": [
+        { "zh": "未来一次重要的人生转化即将发生，这将是你显化旅程的重大里程碑。那个全然觉醒的你，将创造出一个即使是现在的你也会为之震惊的现实。", "en": "In the future an important life transformation is about to occur, marking a major milestone in your manifestation journey. The fully awakened version of you will create a reality that even the current you will be astonished by." },
+        { "zh": "那个召唤你已久的更高版本的自己，即将真正地显化为你的日常现实。那不是一个遥远的理想——它正在走向你，每一天，它都更近了一步。", "en": "The higher version of yourself that has been calling to you for so long is about to truly manifest as your daily reality. It is not a distant ideal — it is walking toward you, drawing one step closer with every day." },
+        { "zh": "未来的觉醒将是真实的、完整的，不是灵光一闪，而是一种稳固的意识转化。那种转化将永久地改变你吸引现实的方式，让你的显化进入一个崭新的维度。", "en": "The future awakening will be real and complete — not a flash of inspiration, but a stable transformation of consciousness. That transformation will permanently change the way you attract reality, taking your manifestation into an entirely new dimension." }
+      ]
+    },
+    "21": {
+      "name_zh": "世界", "name_en": "The World",
+      "energy": "completion", "jewelry_key": "abundance",
+      "past": [
+        { "zh": "过去你完成了一个重要的人生章节，以圆满的方式抵达了某个终点。那份完成感是宇宙颁给你的最高荣耀，也是你下一段旅程最丰盛的起点。", "en": "In the past you completed an important chapter of your life, arriving at a certain ending in wholeness. That sense of completion is the universe's highest honor bestowed upon you, and the most abundant starting point for your next journey." },
+        { "zh": "曾经你以一种令人惊叹的方式将许多分散的力量整合为一，创造出了一个完整而和谐的现实。那份整合的能力，是你灵魂最珍贵的天赋之一。", "en": "Once you integrated many scattered forces in an astonishing way, creating a whole and harmonious reality. That capacity for integration is one of your soul's most precious gifts." },
+        { "zh": "过去你曾经历过一种深刻的'抵达感'——不是终止，而是圆满。那个圆满的时刻，是宇宙在你生命的剧场里安排的最华丽的一幕，它告诉你：完成是可能的，显化是真实的。", "en": "In the past you experienced a profound sense of 'arrival' — not an end, but a wholeness. That moment of wholeness was the most magnificent scene the universe arranged in the theater of your life, telling you: completion is possible, manifestation is real." }
+      ],
+      "present": [
+        { "zh": "此刻你的显化能量处于一种圆融完整的状态。你与宇宙之间的共创正在以最和谐的方式进行，你此刻能够触及的现实，比你意识到的要广阔得多。", "en": "Right now your manifestation energy is in a state of wholeness and completion. Your co-creation with the universe is proceeding in the most harmonious way, and the reality you are capable of touching right now is far more expansive than you realize." },
+        { "zh": "现在你站在一个整合与收获的节点上。过去所有的经历、所有的挑战、所有的成长，此刻正在以一种美妙的方式汇集，为你的下一个伟大显化提供最深厚的土壤。", "en": "Right now you stand at a node of integration and harvest. Every past experience, every challenge, every growth — right now they are converging in a beautiful way, providing the richest soil for your next great manifestation." },
+        { "zh": "此刻你被邀请去庆祝你已经走过的路，而不只是盯着尚未抵达的地方。那份对已有成就的感恩，将以惊人的速度放大你的显化频率，为下一个愿景的实现加速。", "en": "Right now you are invited to celebrate the path you have already walked, not only to stare at the destination not yet reached. That gratitude for what has already been achieved will amplify your manifestation frequency at astonishing speed, accelerating the realization of your next vision." }
+      ],
+      "future": [
+        { "zh": "未来你将实现一个具有里程碑意义的人生愿景。那个你曾经以为遥不可及的梦想，正在以最完美的形态向你走来，并且它比你想象的更近。", "en": "In the future you will realize a milestone vision for your life. The dream you once thought was out of reach is walking toward you in its most perfect form — and it is closer than you imagine." },
+        { "zh": "一次真正意义上的圆满即将到来。那不是所有问题的消失，而是所有经历的整合——你将在那种完整性中，感受到你显化能力的全部重量与光芒。", "en": "A genuine wholeness is coming — not the disappearance of all problems, but the integration of all experience. Within that completeness you will feel the full weight and radiance of your manifestation power." },
+        { "zh": "未来的你将站在生命的舞台中央，以一种四方皆通的开阔感，迎接宇宙从所有方向为你送来的礼物。那是显化的最终形态：你不再追求，而是自然地接收。", "en": "The future version of you will stand at the center of life's stage, open in all four directions, welcoming the gifts the universe sends from every side. That is the ultimate form of manifestation: no longer pursuing, but naturally receiving." }
+      ]
+    }
+  },
+
+  "jewelry": {
+    "hope":           { "name_zh": "月光石项链",   "name_en": "Moonstone Necklace",    "desc_zh": "月光石携带月亮的柔光，增强你对宇宙的信任与接收力，是希望与直觉的守护石。",     "desc_en": "Moonstone carries the moon's soft light, amplifying trust and receptivity — guardian stone of hope and intuition.", "img": "images/moonstone.png" },
+    "intuition":      { "name_zh": "紫水晶手串",   "name_en": "Amethyst Bracelet",     "desc_zh": "紫水晶激活第三眼脉轮，深化你的直觉与灵性感知，引导显化能量精准落地。",         "desc_en": "Amethyst activates the third-eye chakra, deepening intuition and spiritual perception, guiding manifestation energy to land with precision.", "img": "images/Amethyst.png" },
+    "abundance":      { "name_zh": "绿幽灵水晶",   "name_en": "Green Phantom Crystal", "desc_zh": "绿幽灵是丰盛之石，共鸣皇后能量，为你的生命持续吸引财富与爱。",               "desc_en": "Green Phantom is the stone of abundance, resonating with Empress energy, continuously attracting wealth and love into your life.", "img": "images/GreenPhantom.png" },
+    "transformation": { "name_zh": "黑曜石手链",   "name_en": "Obsidian Bracelet",     "desc_zh": "黑曜石是强力的净化石，清除旧有能量与负面模式，为新的显化扫清道路。",           "desc_en": "Obsidian is a powerful purifying stone, clearing old energies and negative patterns to pave the way for new manifestation.", "img": "images/ObsidianBracelet.png" },
+    "joy":            { "name_zh": "黄水晶吊坠",   "name_en": "Citrine Pendant",       "desc_zh": "黄水晶携带太阳的喜悦频率，提升自信与显化动能，是繁荣与成功的象征。",           "desc_en": "Citrine carries the sun's joyful frequency, elevating confidence and manifestation momentum — a symbol of prosperity and success.", "img": "images/CitrinePendant.png" },
+    "mystery":        { "name_zh": "拉长石戒指",   "name_en": "Labradorite Ring",      "desc_zh": "拉长石如月光般变幻，揭示内在真相，守护你在显化之路上的神秘魔力。",             "desc_en": "Labradorite shifts like moonlight, unveiling inner truths and protecting the mysterious magic on your manifestation path.", "img": "images/LabradoriteRing.png" },
+    "victory":        { "name_zh": "虎眼石手链",   "name_en": "Tiger Eye Bracelet",    "desc_zh": "虎眼石增强意志力与行动力，帮助你在显化之路上保持专注、突破障碍。",             "desc_en": "Tiger Eye strengthens willpower and drive, helping you stay focused and break through obstacles on your manifestation path.", "img": "images/TigerEyeBracelet.png" },
+    "balance":        { "name_zh": "粉晶吊坠",     "name_en": "Rose Quartz Pendant",   "desc_zh": "粉晶平衡心轮，以爱的频率吸引和谐的能量与关系，是最温柔的显化助力。",           "desc_en": "Rose Quartz balances the heart chakra, attracting harmonious energy and relationships on the frequency of love — the gentlest manifestation aid.", "img": "images/RoseQuartzPendant.png" },
+    "default":        { "name_zh": "白水晶手链",   "name_en": "Clear Quartz Bracelet", "desc_zh": "白水晶是所有显化能量的纯净放大器，为你的意图注入清明与力量。",               "desc_en": "Clear Quartz is the pure amplifier of all manifestation energies, infusing your intentions with clarity and power.", "img": "images/ClearQuartzBracelet.png" }
+  }
+}

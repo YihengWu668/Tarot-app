@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Love Alchemist · Tarot Reveal</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Cinzel:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg:      #07060a;
+  --gold:    #d4aa6a;
+  --gold2:   #f0d898;
+  --gold3:   #7a5a28;
+  --white:   #f8f4ee;
+  --mist:    #8a8070;
+  --card-w:  210px;
+  --card-h:  368px;
+}
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+html,body{width:100%;height:100%;overflow:hidden;background:var(--bg)}
+body{font-family:'Cormorant Garamond',serif;color:var(--white);cursor:none}
+
+/* cursor */
+#cur{position:fixed;width:7px;height:7px;background:var(--gold);border-radius:50%;pointer-events:none;z-index:9999;transform:translate(-50%,-50%);mix-blend-mode:screen}
+#cur-r{position:fixed;width:30px;height:30px;border:1px solid rgba(212,170,106,.45);border-radius:50%;pointer-events:none;z-index:9998;transform:translate(-50%,-50%);transition:left .06s,top .06s}
+
+canvas{position:fixed;inset:0;z-index:0;pointer-events:none}
+
+/* top gold line */
+.tl{position:fixed;top:0;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,var(--gold),var(--gold3),transparent);z-index:10}
+
+/* watermark */
+.wm{position:fixed;bottom:1.8rem;right:2rem;font-family:'Cinzel',serif;font-size:.52rem;letter-spacing:.22em;color:rgba(212,170,106,.3);z-index:10;text-transform:uppercase}
+
+/* restart */
+#btn-rs{position:fixed;top:1.8rem;left:2rem;z-index:200;font-family:'Cinzel',serif;font-size:.5rem;letter-spacing:.18em;color:rgba(212,170,106,.4);background:none;border:none;cursor:none;text-transform:uppercase;transition:color .3s;display:none}
+#btn-rs:hover{color:var(--gold)}
+#btn-rs.show{display:block}
+
+/* ════ PHASE 1 FAN ════ */
+#p-fan{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;z-index:1}
+
+.fan-prompt{font-family:'Cinzel',serif;font-size:.72rem;letter-spacing:.38em;color:var(--gold);text-transform:uppercase;margin-bottom:3.2rem;opacity:0;animation:fadeUp .9s .4s ease forwards}
+@keyframes fadeUp{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+
+.fan-stage{position:relative;width:640px;height:430px;flex-shrink:0}
+
+/* fan card */
+.fc{
+  position:absolute;width:var(--card-w);height:var(--card-h);
+  left:50%;top:50%;transform-origin:50% 118%;
+  border-radius:10px;cursor:none;
+  transition:transform .65s cubic-bezier(.34,1.35,.64,1),box-shadow .35s,filter .3s,opacity .4s;
+  opacity:0;
+}
+.fc-back{
+  position:absolute;inset:0;border-radius:10px;
+  background:linear-gradient(158deg,#18120e 0%,#0d0a07 100%);
+  border:1px solid var(--gold3);overflow:hidden;
+  display:flex;align-items:center;justify-content:center;
+}
+.fc-back::before{
+  content:'';position:absolute;inset:0;
+  background:
+    radial-gradient(ellipse at 42% 32%,rgba(212,170,106,.14) 0%,transparent 58%),
+    repeating-linear-gradient(45deg,transparent,transparent 11px,rgba(212,170,106,.025) 11px,rgba(212,170,106,.025) 12px);
+}
+.fc-border{position:absolute;inset:8px;border:1px solid rgba(212,170,106,.18);border-radius:6px;pointer-events:none}
+
+/* card number — big and visible */
+.fc-num{
+  position:relative;z-index:2;
+  font-family:'Cinzel',serif;
+  font-size:2.8rem;font-weight:600;
+  color:rgba(212,170,106,.55);
+  letter-spacing:.04em;
+  text-shadow:0 0 30px rgba(212,170,106,.25);
+  user-select:none;
+}
+
+.fc:hover .fc-back{border-color:var(--gold);box-shadow:0 0 28px rgba(212,170,106,.2)}
+.fc:hover .fc-num{color:rgba(212,170,106,.8)}
+.fc.chosen .fc-back{background:linear-gradient(158deg,#22180e 0%,#14100a 100%);border-color:var(--gold);box-shadow:0 0 50px rgba(212,170,106,.3)}
+.fc.chosen .fc-num{color:var(--gold);text-shadow:0 0 24px rgba(212,170,106,.6)}
+.fc.used{pointer-events:none}
+
+/* ════ PHASE 2 REVEAL ════ */
+#p-rev{position:absolute;inset:0;display:none;align-items:center;justify-content:center;padding:0 6vw;gap:clamp(2.5rem,5vw,5rem);z-index:1}
+
+/* big card */
+.bc-wrap{flex-shrink:0;width:clamp(175px,20vw,265px);aspect-ratio:.577;position:relative}
+.bc-aura{position:absolute;inset:-35px;background:radial-gradient(ellipse at center,rgba(212,170,106,.14) 0%,transparent 68%);border-radius:50%;pointer-events:none;animation:aura 4s ease-in-out infinite}
+@keyframes aura{0%,100%{transform:scale(1);opacity:.55}50%{transform:scale(1.14);opacity:1}}
+
+.bc-inner{width:100%;height:100%;animation:float 5.5s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0) rotate3d(0,1,0,0deg)}35%{transform:translateY(-10px) rotate3d(0,1,0,2.5deg)}70%{transform:translateY(5px) rotate3d(0,1,0,-1.5deg)}}
+
+.bc-face{
+  position:absolute;inset:0;border-radius:12px;
+  background:linear-gradient(158deg,#1e1710 0%,#100d09 100%);
+  border:1px solid rgba(212,170,106,.45);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;overflow:hidden;
+  box-shadow:0 0 0 1px rgba(212,170,106,.12),0 32px 90px rgba(0,0,0,.85),0 0 70px rgba(212,170,106,.07);
+}
+.bc-face::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 50% 18%,rgba(212,170,106,.2) 0%,transparent 62%)}
+.bc-face::after{
+  content:'';position:absolute;top:0;left:-100%;width:50%;height:100%;
+  background:linear-gradient(90deg,transparent,rgba(255,255,255,.04),transparent);
+  animation:sweep 4.5s ease-in-out infinite
+}
+@keyframes sweep{0%,60%,100%{left:-100%}30%{left:160%}}
+.bc-fb{position:absolute;inset:10px;border:1px solid rgba(212,170,106,.22);border-radius:8px;pointer-events:none;box-shadow:inset 0 0 28px rgba(212,170,106,.04)}
+
+.bc-emoji{font-size:clamp(3.2rem,6.5vw,5rem);filter:drop-shadow(0 0 22px rgba(212,170,106,.5));position:relative;z-index:1;animation:glow 3.5s ease-in-out infinite}
+@keyframes glow{0%,100%{filter:drop-shadow(0 0 18px rgba(212,170,106,.4))}50%{filter:drop-shadow(0 0 42px rgba(212,170,106,.8))}}
+.bc-name{font-family:'Cinzel',serif;font-size:clamp(.52rem,1.1vw,.7rem);letter-spacing:.22em;color:var(--gold);text-transform:uppercase;margin-top:.75rem;position:relative;z-index:1}
+.bc-roman{font-family:'Cinzel',serif;font-size:clamp(.42rem,.85vw,.58rem);letter-spacing:.3em;color:var(--gold3);margin-top:.28rem;position:relative;z-index:1}
+
+/* card number badge on reveal card */
+.bc-num{
+  position:absolute;top:14px;left:50%;transform:translateX(-50%);
+  font-family:'Cinzel',serif;font-size:.58rem;letter-spacing:.14em;
+  color:rgba(212,170,106,.5);z-index:3;
+  background:rgba(0,0,0,.35);padding:.2rem .6rem;border-radius:20px;
+  border:1px solid rgba(212,170,106,.2);
+}
+
+/* text panel */
+.tp{flex:1;max-width:500px;opacity:0;transform:translateX(28px)}
+.tp.in{animation:slideIn .9s .35s cubic-bezier(.25,.8,.25,1) forwards}
+@keyframes slideIn{to{opacity:1;transform:translateX(0)}}
+
+.tp-eye{font-family:'Cinzel',serif;font-size:clamp(.5rem,1vw,.63rem);letter-spacing:.38em;color:var(--gold);text-transform:uppercase;margin-bottom:.85rem;display:flex;align-items:center;gap:.65rem}
+.tp-eye::before{content:'';flex:1;max-width:36px;height:1px;background:linear-gradient(90deg,transparent,var(--gold))}
+
+.tp-title{font-family:'Cormorant Garamond',serif;font-size:clamp(1.8rem,4vw,3rem);font-weight:300;line-height:1.1;color:var(--white);margin-bottom:1.3rem;letter-spacing:.02em}
+
+.tp-div{width:55px;height:1px;background:linear-gradient(90deg,var(--gold),transparent);margin-bottom:1.3rem}
+
+.tp-body{font-size:clamp(.88rem,1.7vw,1.05rem);line-height:2.05;color:rgba(248,244,238,.7);font-style:italic;font-weight:300;margin-bottom:1.7rem}
+
+.tp-kws{display:flex;gap:.55rem;flex-wrap:wrap;margin-bottom:1.9rem}
+.kw{font-family:'Cinzel',serif;font-size:.5rem;letter-spacing:.16em;color:var(--gold3);border:1px solid rgba(212,170,106,.22);padding:.25rem .72rem;text-transform:uppercase}
+
+.tp-cta{font-family:'Cinzel',serif;font-size:.58rem;letter-spacing:.24em;color:var(--bg);background:var(--gold);border:none;padding:.82rem 2rem;cursor:none;position:relative;overflow:hidden;transition:background .3s}
+.tp-cta:hover{background:var(--gold2)}
+.tp-cta::after{content:'';position:absolute;top:0;left:-100%;width:50%;height:100%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.18),transparent);animation:sweep 2.8s ease-in-out infinite}
+
+/* particle */
+.pt{position:fixed;pointer-events:none;z-index:100;border-radius:50%;animation:ptf var(--d) ease-out forwards}
+@keyframes ptf{from{opacity:1;transform:translate(0,0) scale(1)}to{opacity:0;transform:var(--tx) scale(0)}}
+</style>
+</head>
+<body>
+
+<div id="cur"></div>
+<div id="cur-r"></div>
+<canvas id="cv"></canvas>
+<div class="tl"></div>
+<div class="wm">The Love Alchemist</div>
+<button id="btn-rs" onclick="restart()">↺ Reset</button>
+
+<div id="p-fan">
+  <div class="fan-prompt">Nine cards · One truth · Choose yours</div>
+  <div class="fan-stage" id="fan-stage"></div>
+</div>
+
+<div id="p-rev">
+  <div class="bc-wrap" id="bc-wrap">
+    <div class="bc-aura"></div>
+    <div class="bc-inner">
+      <div class="bc-face">
+        <div class="bc-fb"></div>
+        <div class="bc-num" id="rev-num">Card 1</div>
+        <div class="bc-emoji" id="rev-emoji">✨</div>
+        <div class="bc-name" id="rev-name">The Star</div>
+        <div class="bc-roman" id="rev-roman">XVII</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="tp" id="tp">
+    <div class="tp-eye" id="tp-eye">Love Reading</div>
+    <div class="tp-title" id="tp-title">Hope &amp;<br>Healing</div>
+    <div class="tp-div"></div>
+    <div class="tp-body" id="tp-body">Your reading text here.</div>
+    <div class="tp-kws" id="tp-kws"></div>
+    <button class="tp-cta" onclick="nextCard()">Draw Another Card ✦</button>
+  </div>
+</div>
+
+<script>
+// ══════════════════════════════════
+//  CARD DATA  (9 cards shown in fan)
+// ══════════════════════════════════
+const CARDS = [
+  {id:0,  emoji:'🌟', name:'The Fool',          roman:'0',
+   theme:'A New Chapter',       color:'rgba(212,170,106,.14)',
+   body:'You stand at the very edge of something entirely new. The universe is asking you to trust — not the path ahead, but the energy within you. Your greatest love story begins the moment you stop waiting for permission.',
+   keys:['New Beginnings','Leap of Faith','Open Heart']},
+  {id:1,  emoji:'🪄', name:'The Magician',       roman:'I',
+   theme:'You Have the Power',  color:'rgba(180,140,80,.15)',
+   body:'Every tool you need to manifest the love you desire already lives within you. Your words, your intention, your energy — these are the real magic. The universe is simply waiting for you to pick them up.',
+   keys:['Manifestation','Willpower','Alignment']},
+  {id:2,  emoji:'🌙', name:'The High Priestess', roman:'II',
+   theme:'Trust the Mystery',   color:'rgba(160,140,200,.1)',
+   body:'Your intuition about this person — or this situation — is not wrong. There is a deeper current beneath the surface that logic cannot reach. Go still, and listen to what you already know.',
+   keys:['Intuition','Hidden Truth','Inner Knowing']},
+  {id:3,  emoji:'🌸', name:'The Empress',        roman:'III',
+   theme:'You Are Magnetic',    color:'rgba(200,160,160,.12)',
+   body:'You are in your most magnetic season right now. Love, abundance, warmth — they are all drawn to your frequency. Stop chasing. Start blooming. The right person is already noticing your light.',
+   keys:['Abundance','Magnetism','Self-Love']},
+  {id:6,  emoji:'💫', name:'The Lovers',         roman:'VI',
+   theme:'A Sacred Choice',     color:'rgba(212,170,106,.18)',
+   body:'This card speaks of a heart-level connection that is either arriving or asking to deepen. The universe presents you with a choice — not between two people, but between fear and love. Choose love.',
+   keys:['Connection','Sacred Bond','Heart Choice']},
+  {id:14, emoji:'🌈', name:'Temperance',         roman:'XIV',
+   theme:'Divine Timing',       color:'rgba(160,200,180,.1)',
+   body:'This is not a delay — it is divine orchestration. The love you are manifesting is being refined to match your highest frequency. Every moment of patience is a brushstroke on a masterpiece.',
+   keys:['Patience','Balance','Perfect Timing']},
+  {id:17, emoji:'✨', name:'The Star',           roman:'XVII',
+   theme:'Hope & Healing',      color:'rgba(180,200,220,.1)',
+   body:'The universe has heard your wish. You are standing at the edge of something luminous — a love that feels like coming home to yourself. Trust the light you carry. What you desire is already reaching for you.',
+   keys:['Hope','Healing','Manifestation']},
+  {id:19, emoji:'☀️', name:'The Sun',            roman:'XIX',
+   theme:'Joy Is Coming',       color:'rgba(220,180,80,.12)',
+   body:'After the waiting, after the doubt — here comes the light. This card is a love letter from the universe: joy is not only possible for you, it is inevitable. Your energy right now is irresistible.',
+   keys:['Joy','Radiance','Abundance']},
+  {id:13, emoji:'🦋', name:'Death',              roman:'XIII',
+   theme:'Beautiful Transformation', color:'rgba(140,120,160,.12)',
+   body:'Something is ending so that something extraordinary can begin. Do not mourn what is leaving — it was always meant to clear the way for the love that truly sees you. You are being transformed, not broken.',
+   keys:['Transformation','Release','Rebirth']},
+];
+
+let fanEls=[], chosen=null, usedIds=new Set();
+
+// ── canvas bg
+(function(){
+  const cv=document.getElementById('cv');
+  const cx=cv.getContext('2d');
+  let W,H,stars=[],blobs=[];
+  function resize(){W=cv.width=innerWidth;H=cv.height=innerHeight}
+  resize();window.addEventListener('resize',resize);
+  for(let i=0;i<130;i++) stars.push({x:Math.random(),y:Math.random(),r:Math.random()*1.5+.2,ph:Math.random()*Math.PI*2,sp:Math.random()*.007+.002,dr:(Math.random()-.5)*.00009,g:Math.random()>.45});
+  for(let i=0;i<5;i++) blobs.push({x:Math.random(),y:Math.random(),rx:.16+Math.random()*.2,ry:.1+Math.random()*.13,ph:Math.random()*Math.PI*2,sp:.0025+Math.random()*.002,dx:(Math.random()-.5)*.00022,dy:(Math.random()-.5)*.00016});
+  (function tick(){
+    cx.clearRect(0,0,W,H);
+    blobs.forEach(b=>{
+      b.ph+=b.sp;b.x+=b.dx;b.y+=b.dy;
+      if(b.x<-.1)b.x=1.1;if(b.x>1.1)b.x=-.1;
+      if(b.y<-.1)b.y=1.1;if(b.y>1.1)b.y=-.1;
+      const a=(Math.sin(b.ph)*.5+.5)*.055;
+      const g=cx.createRadialGradient(b.x*W,b.y*H,0,b.x*W,b.y*H,b.rx*W);
+      g.addColorStop(0,`rgba(212,170,106,${a})`);g.addColorStop(1,'transparent');
+      cx.beginPath();cx.ellipse(b.x*W,b.y*H,b.rx*W,b.ry*H,0,0,Math.PI*2);
+      cx.fillStyle=g;cx.fill();
+    });
+    stars.forEach(s=>{
+      s.ph+=s.sp;s.x+=s.dr;
+      if(s.x<0)s.x=1;if(s.x>1)s.x=0;
+      const a=(Math.sin(s.ph)*.5+.5)*(s.g?.52:.28);
+      cx.beginPath();cx.arc(s.x*W,s.y*H,s.r,0,Math.PI*2);
+      cx.fillStyle=s.g?`rgba(212,170,106,${a})`:`rgba(248,244,238,${a})`;
+      cx.fill();
+    });
+    requestAnimationFrame(tick);
+  })();
+})();
+
+// ── cursor
+const $cur=document.getElementById('cur');
+const $ring=document.getElementById('cur-r');
+document.addEventListener('mousemove',e=>{
+  $cur.style.left=e.clientX+'px';$cur.style.top=e.clientY+'px';
+  $ring.style.left=e.clientX+'px';$ring.style.top=e.clientY+'px';
+});
+
+// ── shuffle
+function shuffle(a){const b=[...a];for(let i=b.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[b[i],b[j]]=[b[j],b[i]]}return b}
+
+// ── init fan
+function initFan(){
+  chosen=null;
+  let pool=CARDS.filter(c=>!usedIds.has(c.id));
+  if(pool.length<9){usedIds.clear();pool=[...CARDS];}
+  const cards=shuffle(pool).slice(0,9);
+  const stage=document.getElementById('fan-stage');
+  stage.innerHTML='';fanEls=[];
+  const n=cards.length,arc=152,start=-arc/2,step=arc/(n-1),R=310;
+  cards.forEach((card,i)=>{
+    const el=document.createElement('div');
+    el.className='fc';
+    el.dataset.cardIdx=i;
+    // number label: 1-9
+    el.innerHTML=`<div class="fc-back">
+      <div class="fc-border"></div>
+      <div class="fc-num">${i+1}</div>
+    </div>`;
+    el.style.cssText=`transform:translate(-50%,-50%) rotate(0deg);z-index:${i};opacity:0`;
+    el.addEventListener('click',()=>onPick(i,el,card));
+    stage.appendChild(el);
+    fanEls.push(el);
+  });
+  // open fan
+  setTimeout(()=>{
+    fanEls.forEach((el,i)=>{
+      const deg=start+step*i;
+      const rad=deg*Math.PI/180;
+      const tx=Math.sin(rad)*R*.43;
+      const ty=-Math.cos(rad)*R*.3+R*.09;
+      el.style.transitionDelay=`${i*32}ms`;
+      el.style.opacity='1';
+      el.style.transform=`translate(calc(-50% + ${tx}px),calc(-50% + ${ty}px)) rotate(${deg*.88}deg)`;
+    });
+  },80);
+}
+
+// ── pick
+function onPick(i,el,card){
+  if(chosen!==null)return;
+  chosen=i;
+  usedIds.add(card.id);
+  const rect=el.getBoundingClientRect();
+  burst(rect.left+rect.width/2,rect.top+rect.height/2,24);
+  fanEls.forEach((e,j)=>{
+    if(j===i){
+      e.style.transform+=' translateY(-30px) scale(1.1)';
+      e.style.zIndex='60';
+      e.classList.add('chosen');
+    } else {
+      e.style.opacity='.15';
+      e.style.filter='grayscale(.7)';
+    }
+  });
+  setTimeout(()=>showReveal(card,i+1),950);
+}
+
+// ── reveal
+function showReveal(card,num){
+  document.getElementById('rev-num').textContent=`Card ${num}`;
+  document.getElementById('rev-emoji').textContent=card.emoji;
+  document.getElementById('rev-name').textContent=card.name;
+  document.getElementById('rev-roman').textContent=card.roman;
+  document.getElementById('tp-eye').textContent=`Card ${num} · Love Reading`;
+  document.getElementById('tp-title').innerHTML=card.theme.replace(' ','<br>');
+  document.getElementById('tp-body').textContent=card.body;
+  document.getElementById('tp-kws').innerHTML=card.keys.map(k=>`<span class="kw">${k}</span>`).join('');
+  document.querySelector('.bc-aura').style.background=
+    `radial-gradient(ellipse at center,${card.color} 0%,transparent 70%)`;
+
+  const fan=document.getElementById('p-fan');
+  const rev=document.getElementById('p-rev');
+  fan.style.transition='opacity .5s';fan.style.opacity='0';
+  setTimeout(()=>{
+    fan.style.display='none';
+    rev.style.display='flex';
+    const bc=document.getElementById('bc-wrap');
+    bc.style.cssText='opacity:0;transform:scale(.82) translateX(-24px);transition:opacity .7s,transform .7s cubic-bezier(.34,1.2,.64,1)';
+    setTimeout(()=>{bc.style.opacity='1';bc.style.transform='scale(1) translateX(0)'},40);
+    document.getElementById('tp').classList.add('in');
+    setTimeout(()=>{
+      const r=bc.getBoundingClientRect();
+      burst(r.left+r.width/2,r.top+r.height/2,20);
+    },520);
+  },500);
+  document.getElementById('btn-rs').classList.add('show');
+}
+
+function nextCard(){
+  chosen=null;
+  const rev=document.getElementById('p-rev');
+  const fan=document.getElementById('p-fan');
+  rev.style.transition='opacity .4s';rev.style.opacity='0';
+  setTimeout(()=>{
+    rev.style.display='none';rev.style.opacity='1';rev.style.transition='';
+    document.getElementById('tp').classList.remove('in');
+    fan.style.display='flex';fan.style.opacity='1';fan.style.transition='';
+    initFan();
+  },400);
+}
+
+function restart(){
+  usedIds.clear();chosen=null;
+  const rev=document.getElementById('p-rev');
+  const fan=document.getElementById('p-fan');
+  rev.style.display='none';
+  document.getElementById('tp').classList.remove('in');
+  fan.style.display='flex';fan.style.opacity='1';
+  document.getElementById('btn-rs').classList.remove('show');
+  initFan();
+}
+
+// ── particles
+function burst(x,y,n){
+  for(let i=0;i<n;i++){
+    const p=document.createElement('div');
+    p.className='pt';
+    const sz=Math.random()*7+2.5;
+    const ang=(i/n)*Math.PI*2+Math.random()*.5;
+    const dist=Math.random()*125+55;
+    const gold=Math.random()>.28;
+    p.style.cssText=`left:${x}px;top:${y}px;width:${sz}px;height:${sz}px;
+      background:${gold?'rgba(212,170,106,.88)':'rgba(248,244,238,.55)'};
+      --tx:translate(${Math.cos(ang)*dist}px,${Math.sin(ang)*dist}px);
+      --d:${(.7+Math.random()*.7)}s`;
+    document.body.appendChild(p);
+    setTimeout(()=>p.remove(),1500);
+  }
+}
+
+initFan();
+</script>
+</body>
+</html>
